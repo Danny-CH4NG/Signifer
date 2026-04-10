@@ -1,0 +1,279 @@
+{
+  "intersection": {
+    "id": "sample_intersection_v2",
+    "name": "Sample Four-Leg Intersection V2",
+    "center": {
+      "x": 0.0,
+      "y": 0.0,
+      "lat": 25.0480,
+      "lon": 121.5777
+    },
+    "default_speed_kph": 50,
+    "default_lane_width_m": 3.2,
+    "tl_type": "static",
+    "program_id": "weekday_am",
+    "offset": 0
+  },
+  "approaches": [
+    {
+      "id": "north",
+      "direction": "north",
+      "road_name": "North Rd",
+      "point": {
+        "x": 0.0,
+        "y": 120.0
+      },
+      "speed_kph": 50,
+      "lane_width_m": 3.2,
+      "entry_lanes": [
+        {
+          "id": "north_in_0",
+          "movements": ["left"]
+        },
+        {
+          "id": "north_in_1",
+          "movements": ["through"]
+        },
+        {
+          "id": "north_in_2",
+          "movements": ["through", "right"]
+        }
+      ],
+      "exit_lanes": [
+        { "id": "north_out_0" },
+        { "id": "north_out_1" },
+        { "id": "north_out_2" }
+      ]
+    },
+    {
+      "id": "south",
+      "direction": "south",
+      "road_name": "South Rd",
+      "point": {
+        "x": 0.0,
+        "y": -120.0
+      },
+      "speed_kph": 50,
+      "lane_width_m": 3.2,
+      "entry_lanes": [
+        {
+          "id": "south_in_0",
+          "movements": ["left", "through"]
+        },
+        {
+          "id": "south_in_1",
+          "movements": ["through", "right"]
+        }
+      ],
+      "exit_lanes": [
+        { "id": "south_out_0" },
+        { "id": "south_out_1" },
+        { "id": "south_out_2" }
+      ]
+    },
+    {
+      "id": "east",
+      "direction": "east",
+      "road_name": "East Rd",
+      "point": {
+        "x": 120.0,
+        "y": 0.0
+      },
+      "speed_kph": 50,
+      "lane_width_m": 3.2,
+      "entry_lanes": [
+        {
+          "id": "east_in_0",
+          "movements": ["left"]
+        },
+        {
+          "id": "east_in_1",
+          "movements": ["through"]
+        },
+        {
+          "id": "east_in_2",
+          "movements": ["through", "right"]
+        }
+      ],
+      "exit_lanes": [
+        { "id": "east_out_0" },
+        { "id": "east_out_1" },
+        { "id": "east_out_2" }
+      ]
+    },
+    {
+      "id": "west",
+      "direction": "west",
+      "road_name": "West Rd",
+      "point": {
+        "x": -120.0,
+        "y": 0.0
+      },
+      "speed_kph": 50,
+      "lane_width_m": 3.2,
+      "entry_lanes": [
+        {
+          "id": "west_in_0",
+          "movements": ["left"]
+        },
+        {
+          "id": "west_in_1",
+          "movements": ["through"]
+        },
+        {
+          "id": "west_in_2",
+          "movements": ["through", "right"]
+        }
+      ],
+      "exit_lanes": [
+        { "id": "west_out_0" },
+        { "id": "west_out_1" },
+        { "id": "west_out_2" }
+      ]
+    }
+  ],
+  "connections": [
+    { "from": "north", "from_lane": 0, "to": "west", "to_lane": 0, "movement": "left", "signal_group": "ns_left" },
+    { "from": "north", "from_lane": 1, "to": "south", "to_lane": 1, "movement": "through", "signal_group": "ns_through" },
+    { "from": "north", "from_lane": 2, "to": "south", "to_lane": 2, "movement": "through", "signal_group": "ns_through" },
+    { "from": "north", "from_lane": 2, "to": "east", "to_lane": 2, "movement": "right", "signal_group": "north_right" },
+
+    { "from": "south", "from_lane": 0, "to": "east", "to_lane": 0, "movement": "left", "signal_group": "ns_left" },
+    { "from": "south", "from_lane": 0, "to": "north", "to_lane": 1, "movement": "through", "signal_group": "ns_through" },
+    { "from": "south", "from_lane": 1, "to": "north", "to_lane": 2, "movement": "through", "signal_group": "ns_through" },
+    { "from": "south", "from_lane": 1, "to": "west", "to_lane": 2, "movement": "right", "signal_group": "south_right" },
+
+    { "from": "east", "from_lane": 0, "to": "north", "to_lane": 0, "movement": "left", "signal_group": "ew_left" },
+    { "from": "east", "from_lane": 1, "to": "west", "to_lane": 1, "movement": "through", "signal_group": "ew_through" },
+    { "from": "east", "from_lane": 2, "to": "west", "to_lane": 2, "movement": "through", "signal_group": "ew_through" },
+    { "from": "east", "from_lane": 2, "to": "south", "to_lane": 2, "movement": "right", "signal_group": "east_right" },
+
+    { "from": "west", "from_lane": 0, "to": "south", "to_lane": 0, "movement": "left", "signal_group": "ew_left" },
+    { "from": "west", "from_lane": 1, "to": "east", "to_lane": 1, "movement": "through", "signal_group": "ew_through" },
+    { "from": "west", "from_lane": 2, "to": "east", "to_lane": 2, "movement": "through", "signal_group": "ew_through" },
+    { "from": "west", "from_lane": 2, "to": "north", "to_lane": 2, "movement": "right", "signal_group": "west_right" }
+  ],
+  "signal_plan": {
+    "cycle_length": 84,
+    "phases": [
+      {
+        "name": "ns_left",
+        "duration": 10,
+        "signal_groups": {
+          "ns_left": "G"
+        }
+      },
+      {
+        "name": "ns_left_yellow",
+        "duration": 3,
+        "signal_groups": {
+          "ns_left": "y"
+        }
+      },
+      {
+        "name": "ns_through",
+        "duration": 22,
+        "signal_groups": {
+          "ns_through": "G",
+          "north_right": "g",
+          "south_right": "g"
+        }
+      },
+      {
+        "name": "ns_through_yellow",
+        "duration": 3,
+        "signal_groups": {
+          "ns_through": "y",
+          "north_right": "y",
+          "south_right": "y"
+        }
+      },
+      {
+        "name": "ew_left",
+        "duration": 10,
+        "signal_groups": {
+          "ew_left": "G"
+        }
+      },
+      {
+        "name": "ew_left_yellow",
+        "duration": 3,
+        "signal_groups": {
+          "ew_left": "y"
+        }
+      },
+      {
+        "name": "ew_through",
+        "duration": 22,
+        "signal_groups": {
+          "ew_through": "G",
+          "east_right": "g",
+          "west_right": "g"
+        }
+      },
+      {
+        "name": "ew_through_yellow",
+        "duration": 3,
+        "signal_groups": {
+          "ew_through": "y",
+          "east_right": "y",
+          "west_right": "y"
+        }
+      },
+      {
+        "name": "all_red",
+        "duration": 8,
+        "signal_groups": {}
+      }
+    ]
+  },
+  "traffic_demand": {
+    "begin": 0,
+    "end": 3600,
+    "vehicle_types": [
+      {
+        "id": "car",
+        "accel": 2.6,
+        "decel": 4.5,
+        "sigma": 0.5,
+        "length": 5.0,
+        "maxSpeed": 13.9
+      }
+    ],
+    "flows": [
+      { "id": "north_left_flow", "from": "north", "from_lane": 0, "to": "west", "to_lane": 0, "vehicle_type": "car", "vehicles_per_hour": 120, "begin": 0, "end": 3600 },
+      { "id": "north_through_flow_lane1", "from": "north", "from_lane": 1, "to": "south", "to_lane": 1, "vehicle_type": "car", "vehicles_per_hour": 180, "begin": 0, "end": 3600 },
+      { "id": "north_through_flow_lane2", "from": "north", "from_lane": 2, "to": "south", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 180, "begin": 0, "end": 3600 },
+      { "id": "north_right_flow", "from": "north", "from_lane": 2, "to": "east", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 120, "begin": 0, "end": 3600 },
+
+      { "id": "south_left_flow", "from": "south", "from_lane": 0, "to": "east", "to_lane": 0, "vehicle_type": "car", "vehicles_per_hour": 120, "begin": 0, "end": 3600 },
+      { "id": "south_through_flow_lane0", "from": "south", "from_lane": 0, "to": "north", "to_lane": 1, "vehicle_type": "car", "vehicles_per_hour": 170, "begin": 0, "end": 3600 },
+      { "id": "south_through_flow_lane1", "from": "south", "from_lane": 1, "to": "north", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 170, "begin": 0, "end": 3600 },
+      { "id": "south_right_flow", "from": "south", "from_lane": 1, "to": "west", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 120, "begin": 0, "end": 3600 },
+
+      { "id": "east_left_flow", "from": "east", "from_lane": 0, "to": "north", "to_lane": 0, "vehicle_type": "car", "vehicles_per_hour": 110, "begin": 0, "end": 3600 },
+      { "id": "east_through_flow_lane1", "from": "east", "from_lane": 1, "to": "west", "to_lane": 1, "vehicle_type": "car", "vehicles_per_hour": 150, "begin": 0, "end": 3600 },
+      { "id": "east_through_flow_lane2", "from": "east", "from_lane": 2, "to": "west", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 150, "begin": 0, "end": 3600 },
+      { "id": "east_right_flow", "from": "east", "from_lane": 2, "to": "south", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 100, "begin": 0, "end": 3600 },
+
+      { "id": "west_left_flow", "from": "west", "from_lane": 0, "to": "south", "to_lane": 0, "vehicle_type": "car", "vehicles_per_hour": 110, "begin": 0, "end": 3600 },
+      { "id": "west_through_flow_lane1", "from": "west", "from_lane": 1, "to": "east", "to_lane": 1, "vehicle_type": "car", "vehicles_per_hour": 160, "begin": 0, "end": 3600 },
+      { "id": "west_through_flow_lane2", "from": "west", "from_lane": 2, "to": "east", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 160, "begin": 0, "end": 3600 },
+      { "id": "west_right_flow", "from": "west", "from_lane": 2, "to": "north", "to_lane": 2, "vehicle_type": "car", "vehicles_per_hour": 100, "begin": 0, "end": 3600 }
+    ]
+  },
+  "metadata": {
+    "survey_date": "2026-04-10",
+    "source": "manual survey sample V2",
+    "lane_layout_note": {
+      "east_to_west": "3 entry lanes: left, through, through+right / 3 exit lanes",
+      "west_to_east": "3 entry lanes: left, through, through+right / 3 exit lanes",
+      "south_to_north": "2 entry lanes: left+through, through+right / 3 exit lanes",
+      "north_to_south": "3 entry lanes: left, through, through+right / 3 exit lanes"
+    },
+    "reference_osm": {
+      "file": "input/map.osm",
+      "note": "Used only as a visual reference"
+    }
+  }
+}

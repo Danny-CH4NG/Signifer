@@ -1,0 +1,19 @@
+services:
+  sumo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: signifer-sumo:latest
+    container_name: signifer-sumo
+    working_dir: /workspace
+    environment:
+      DISPLAY: ${DISPLAY:-host.docker.internal:0.0}
+      LIBGL_ALWAYS_INDIRECT: "1"
+      QT_X11_NO_MITSHM: "1"
+      SUMO_HOME: /usr/share/sumo
+      PYTHONPATH: /usr/share/sumo/tools
+    volumes:
+      - ./:/workspace
+      - ./shared_output:/shared_output
+    tty: true
+    stdin_open: true
