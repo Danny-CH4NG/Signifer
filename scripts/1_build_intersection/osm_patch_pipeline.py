@@ -1,12 +1,17 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
-from math import asin, cos, radians, sin, sqrt, tan
+from math import asin, cos, radians, sin, sqrt
 from pathlib import Path
 from shutil import copyfile
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
+
+_scripts_dir = Path(__file__).resolve().parent.parent
+if str(_scripts_dir) not in sys.path:
+    sys.path.insert(0, str(_scripts_dir))
+from common.sumo_projection import local_xy_to_lon_lat
 
 from intersection_schema import Connection, IntersectionConfig, ProjectionCheck
 from intersection_to_xml import GeneratedArtifacts, phase_state_for_config, planned_artifacts, write_plain_artifacts
@@ -641,8 +646,8 @@ def _verify_projection_for_junction(
         raise ValueError(f"Missing junction '{junction_id}' in {net_file}")
     junction_x = float(junction.get("x", "0"))
     junction_y = float(junction.get("y", "0"))
-    origin_lon_lat = _local_xy_to_lon_lat(0.0, 0.0, net_offset_x, net_offset_y, proj_parameter)
-    junction_lon_lat = _local_xy_to_lon_lat(junction_x, junction_y, net_offset_x, net_offset_y, proj_parameter)
+    origin_lon_lat = local_xy_to_lon_lat(0.0, 0.0, net_offset_x, net_offset_y, proj_parameter)
+    junction_lon_lat = local_xy_to_lon_lat(junction_x, junction_y, net_offset_x, net_offset_y, proj_parameter)
     center_error_m = _haversine_meters(
         projection_check.center_lat,
         projection_check.center_lon,
@@ -656,94 +661,3 @@ def _verify_projection_for_junction(
             f"{projection_check.center_lon})"
         )
     return origin_lon_lat, junction_lon_lat, center_error_m
-
-
-def _local_xy_to_lon_lat(
-    local_x: float,
-    local_y: float,
-    net_offset_x: float,
-    net_offset_y: float,
-    proj_parameter: str,
-) -> tuple[float, float]:
-    if "+proj=utm" not in proj_parameter:
-        raise ValueError(f"Unsupported projParameter for inverse conversion: {proj_parameter}")
-    zone_fragment = next(
-        (fragment for fragment in proj_parameter.split() if fragment.startswith("+zone=")),
-        None,
-    )
-    if zone_fragment is None:
-        raise ValueError(f"Missing +zone in projParameter: {proj_parameter}")
-    zone = int(zone_fragment.split("=", 1)[1])
-    northern_hemisphere = "+south" not in proj_parameter
-    easting = local_x - net_offset_x
-    northing = local_y - net_offset_y
-    return _utm_to_lon_lat(easting, northing, zone, northern_hemisphere)
-
-
-def _utm_to_lon_lat(
-    easting: float,
-    northing: float,
-    zone: int,
-    northern_hemisphere: bool,
-) -> tuple[float, float]:
-    a = 6378137.0
-    ecc_squared = 0.00669438
-    k0 = 0.9996
-
-    x = easting - 500000.0
-    y = northing
-    if not northern_hemisphere:
-        y -= 10000000.0
-
-    ecc_prime_squared = ecc_squared / (1.0 - ecc_squared)
-    m = y / k0
-    mu = m / (
-        a
-        * (
-            1.0
-            - ecc_squared / 4.0
-            - 3.0 * ecc_squared**2 / 64.0
-            - 5.0 * ecc_squared**3 / 256.0
-        )
-    )
-    e1 = (1.0 - sqrt(1.0 - ecc_squared)) / (1.0 + sqrt(1.0 - ecc_squared))
-
-    phi1_rad = (
-        mu
-        + (3.0 * e1 / 2.0 - 27.0 * e1**3 / 32.0) * sin(2.0 * mu)
-        + (21.0 * e1**2 / 16.0 - 55.0 * e1**4 / 32.0) * sin(4.0 * mu)
-        + (151.0 * e1**3 / 96.0) * sin(6.0 * mu)
-        + (1097.0 * e1**4 / 512.0) * sin(8.0 * mu)
-    )
-
-    n1 = a / sqrt(1.0 - ecc_squared * sin(phi1_rad) ** 2)
-    t1 = tan(phi1_rad) ** 2
-    c1 = ecc_prime_squared * cos(phi1_rad) ** 2
-    r1 = a * (1.0 - ecc_squared) / (1.0 - ecc_squared * sin(phi1_rad) ** 2) ** 1.5
-    d = x / (n1 * k0)
-
-    lat_rad = (
-        phi1_rad
-        - (
-            n1
-            * tan(phi1_rad)
-            / r1
-        )
-        * (
-            d**2 / 2.0
-            - (5.0 + 3.0 * t1 + 10.0 * c1 - 4.0 * c1**2 - 9.0 * ecc_prime_squared) * d**4 / 24.0
-            + (61.0 + 90.0 * t1 + 298.0 * c1 + 45.0 * t1**2 - 252.0 * ecc_prime_squared - 3.0 * c1**2)
-            * d**6
-            / 720.0
-        )
-    )
-    lon_origin = (zone - 1) * 6 - 180 + 3
-    lon_rad = (
-        d
-        - (1.0 + 2.0 * t1 + c1) * d**3 / 6.0
-        + (5.0 - 2.0 * c1 + 28.0 * t1 - 3.0 * c1**2 + 8.0 * ecc_prime_squared + 24.0 * t1**2) * d**5 / 120.0
-    ) / cos(phi1_rad)
-
-    lat = lat_rad * 180.0 / 3.141592653589793
-    lon = lon_origin + lon_rad * 180.0 / 3.141592653589793
-    return lon, lat
