@@ -4,6 +4,8 @@
 
 Signifer 是一套為城市交通應變設計的智慧決策支援系統。它的核心精神在於：突發事件發生時，快速匯集專家經驗與歷史資訊，進行多套交通策略生成協助決策。
 
+**線上 Demo：** [signifer.vercel.app](https://signifer.vercel.app)
+
 ## 核心功能
 
 - 從 OSM 與路口調查資料建立可模擬的 SUMO 路口情境

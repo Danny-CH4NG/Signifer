@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export function TopBar() {
   return (
     <header className="fixed top-0 z-50 flex h-16 w-full items-center justify-between border-b border-white/10 bg-[#131313]/60 px-6 shadow-[0_8px_32px_0_rgba(0,229,255,0.08)] backdrop-blur-xl">
@@ -14,6 +16,21 @@ export function TopBar() {
             <span>Source: trips.json</span>
           </div>
         </div>
+        <a
+          href="https://github.com/Danny-CH4NG/Signifer"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group inline-flex shrink-0 items-center justify-center"
+          aria-label="Signifer 於 GitHub"
+        >
+          <Image
+            src="/github-white-icon.svg"
+            alt=""
+            width={16}
+            height={16}
+            className="h-4 w-4 shrink-0 opacity-80 invert transition-all group-hover:opacity-100 group-hover:scale-105"
+          />
+        </a>
       </div>
     </header>
   );
