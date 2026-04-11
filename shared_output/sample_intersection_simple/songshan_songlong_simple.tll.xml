@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tlLogics>
+    <tlLogic id="songshan_songlong_simple" type="static" programID="weekday_simple_cross" offset="0">
+        <phase duration="10" state="GrrrGrrrrrrrrrrr" name="ns_left" />
+        <phase duration="3" state="yrrryrrrrrrrrrrr" name="ns_left_yellow" />
+        <phase duration="22" state="rGGgrGGgrrrrrrrr" name="ns_through" />
+        <phase duration="3" state="ryyyryyyrrrrrrrr" name="ns_through_yellow" />
+        <phase duration="10" state="rrrrrrrrGrrrGrrr" name="ew_left" />
+        <phase duration="3" state="rrrrrrrryrrryrrr" name="ew_left_yellow" />
+        <phase duration="22" state="rrrrrrrrrGGgrGGg" name="ew_through" />
+        <phase duration="3" state="rrrrrrrrryyyryyy" name="ew_through_yellow" />
+        <phase duration="8" state="rrrrrrrrrrrrrrrr" name="all_red" />
+    </tlLogic>
+</tlLogics>

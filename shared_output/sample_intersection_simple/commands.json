@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "source_text": "北側直行車道發生事故，該車道完全封閉無法通行",
+    "strategy_count": 3,
+    "model": "gpt-5.4-mini",
+    "scenario_dir": "D:\\Project\\Signifer\\shared_output\\sample_intersection_simple",
+    "sumocfg_file": "D:\\Project\\Signifer\\shared_output\\sample_intersection_simple\\songshan_songlong_simple.sumocfg",
+    "net_file": "D:\\Project\\Signifer\\shared_output\\sample_intersection_simple\\songshan_songlong_simple.net.xml",
+    "generated_at": "2026-04-11T08:49:36.538039+00:00"
+  },
+  "incident": {
+    "summary": "北側直行車道發生事故，該車道已完全封閉無法通行。",
+    "incident_type": "crash",
+    "severity": "high",
+    "importance": "high",
+    "location_text": "北側直行車道",
+    "approach_hint": "north",
+    "travel_direction": "unknown",
+    "lane_selector": "middle",
+    "target_movement": "through",
+    "closure_scope": "full_lane",
+    "lane_count": 1,
+    "closure_condition": "直行車道因事故完全封閉，無法通行。",
+    "signal_bias_hint": "優先降低 north approach 的 through 綠燈供給，並視情況調整分流至左右轉車流。",
+    "confidence": 0.96,
+    "reasoning": "使用者提到「北側直行車道」且情境中 north approach 的中間車道對應 through；又明確說明「完全封閉無法通行」，因此判定為全車道封閉。"
+  },
+  "affected_lanes": [
+    {
+      "approach_id": "north",
+      "edge_id": "north_in",
+      "lane_index": 1,
+      "lane_id": "north_in_1",
+      "lane_position": "middle",
+      "movement": "through",
+      "travel_direction": "north",
+      "closure_scope": "full_lane",
+      "reason": "直行車道因事故完全封閉，無法通行。"
+    }
+  ],
+  "strategies": [
+    {
+      "id": "strategy_1_balanced_diversion",
+      "priority": 1,
+      "summary": "限制受影響車道並延長衝突較低方向的綠燈。",
+      "lane_closures": [
+        {
+          "approach_id": "north",
+          "edge_id": "north_in",
+          "lane_index": 1,
+          "lane_id": "north_in_1",
+          "lane_position": "middle",
+          "movement": "through",
+          "travel_direction": "north",
+          "closure_scope": "full_lane",
+          "reason": "直行車道因事故完全封閉，無法通行。"
+        }
+      ],
+      "reroute_actions": [
+        {
+          "action": "detour_hint",
+          "from_edge_id": "north_in",
+          "affected_lane_id": "north_in_1",
+          "affected_movement": "through",
+          "target_edge_id": "east_out",
+          "target_lane_index": 2,
+          "selection_share": 0.45,
+          "force_change": true,
+          "fallback_mode": "stop_before_closure",
+          "message": "建議將 north_in_1 的受影響車流優先導向 east_out。"
+        }
+      ],
+      "signal_adjustments": [
+        {
+          "signal_id": "songshan_songlong_simple",
+          "phase_name": "north_through_priority",
+          "secondary_phase_name": null,
+          "action": "extend_green",
+          "delta_seconds": 8,
+          "secondary_delta_seconds": null,
+          "rationale": "限制受影響車道並延長衝突較低方向的綠燈。 事故嚴重度為 high。"
+        }
+      ],
+      "expected_effect": "以最小號誌改動換取基本繞道路徑。",
+      "rationale": "使用者提到「北側直行車道」且情境中 north approach 的中間車道對應 through；又明確說明「完全封閉無法通行」，因此判定為全車道封閉。",
+      "simulation_notes": []
+    },
+    {
+      "id": "strategy_2_aggressive_diversion",
+      "priority": 2,
+      "summary": "提高改道路徑權重並明顯降低事故方向的放行比例。",
+      "lane_closures": [
+        {
+          "approach_id": "north",
+          "edge_id": "north_in",
+          "lane_index": 1,
+          "lane_id": "north_in_1",
+          "lane_position": "middle",
+          "movement": "through",
+          "travel_direction": "north",
+          "closure_scope": "full_lane",
+          "reason": "直行車道因事故完全封閉，無法通行。"
+        }
+      ],
+      "reroute_actions": [
+        {
+          "action": "reroute_flow",
+          "from_edge_id": "north_in",
+          "affected_lane_id": "north_in_1",
+          "affected_movement": "through",
+          "target_edge_id": "west_out",
+          "target_lane_index": 0,
+          "selection_share": 1.0,
+          "force_change": true,
+          "fallback_mode": "stop_before_closure",
+          "message": "建議將 north_in_1 的受影響車流優先導向 west_out。"
+        }
+      ],
+      "signal_adjustments": [
+        {
+          "signal_id": "songshan_songlong_simple",
+          "phase_name": "north_through_priority",
+          "secondary_phase_name": "east_through_priority",
+          "action": "rebalance_split",
+          "delta_seconds": 15,
+          "secondary_delta_seconds": 15,
+          "rationale": "提高改道路徑權重並明顯降低事故方向的放行比例。 事故嚴重度為 high。"
+        }
+      ],
+      "expected_effect": "較積極地把受影響 movement 導向替代路徑。",
+      "rationale": "使用者提到「北側直行車道」且情境中 north approach 的中間車道對應 through；又明確說明「完全封閉無法通行」，因此判定為全車道封閉。",
+      "simulation_notes": []
+    },
+    {
+      "id": "strategy_3_signal_buffer",
+      "priority": 3,
+      "summary": "保守處理，優先保證模擬穩定並降低衝突。",
+      "lane_closures": [
+        {
+          "approach_id": "north",
+          "edge_id": "north_in",
+          "lane_index": 1,
+          "lane_id": "north_in_1",
+          "lane_position": "middle",
+          "movement": "through",
+          "travel_direction": "north",
+          "closure_scope": "full_lane",
+          "reason": "直行車道因事故完全封閉，無法通行。"
+        }
+      ],
+      "reroute_actions": [
+        {
+          "action": "warn_only",
+          "from_edge_id": "north_in",
+          "affected_lane_id": "north_in_1",
+          "affected_movement": "through",
+          "target_edge_id": null,
+          "target_lane_index": null,
+          "selection_share": 0.0,
+          "force_change": false,
+          "fallback_mode": "stop_before_closure",
+          "message": "針對 north_in_1 發布告警，提醒後續 TraCI 執行器處理。"
+        }
+      ],
+      "signal_adjustments": [
+        {
+          "signal_id": "songshan_songlong_simple",
+          "phase_name": "north_through_priority",
+          "secondary_phase_name": null,
+          "action": "hold_red",
+          "delta_seconds": 10,
+          "secondary_delta_seconds": null,
+          "rationale": "保守處理，優先保證模擬穩定並降低衝突。 事故嚴重度為 high。"
+        }
+      ],
+      "expected_effect": "以號誌緩衝為主，繞道建議為輔。",
+      "rationale": "使用者提到「北側直行車道」且情境中 north approach 的中間車道對應 through；又明確說明「完全封閉無法通行」，因此判定為全車道封閉。",
+      "simulation_notes": []
+    }
+  ],
+  "simulation_check": {
+    "selected_strategy_id": "strategy_1_balanced_diversion",
+    "status": "passed",
+    "attempts": 1,
+    "command": "docker compose run --rm sumo sumo -c /workspace/shared_output/sample_intersection_simple/songshan_songlong_simple.sumocfg",
+    "backend": "docker",
+    "errors": [],
+    "stdout_tail": "Loading net-file from '/workspace/shared_output/sample_intersection_simple/songshan_songlong_simple.net.xml' ... done (6ms).\nLoading done.\nSimulation version 1.12.0 started with time: 0.00\nSimulation ended at time: 3600.00\nReason: The final simulation step has been reached.\nPerformance: \n Duration: 0.51s\n Real time factor: 7086.61\n UPS: 664265.748031\nVehicles: \n Inserted: 1377 (Loaded: 1820)\n Running: 100\n Waiting: 443\n\n",
+    "stderr_tail": null
+  },
+  "validation": {
+    "lane_ids_exist_in_net": true,
+    "edge_lane_pairs_valid": true,
+    "missing_lane_ids": [],
+    "mismatched_lane_indexes": []
+  }
+}

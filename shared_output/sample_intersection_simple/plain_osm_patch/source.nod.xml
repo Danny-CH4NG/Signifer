@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-10 13:20:41 by Eclipse SUMO netconvert Version 1.12.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="/workspace/input/map.osm"/>
+    </input>
+
+    <output>
+        <output-file value="/workspace/shared_output/sample_intersection_simple/songshan_songlong_simple.base_from_osm.net.xml"/>
+        <plain-output-prefix value="/workspace/shared_output/sample_intersection_simple/plain_osm_patch/source"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<nodes version="1.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="-355778.67,-2770728.73" convBoundary="0.00,0.00,981.74,510.09" origBoundary="121.570355,25.045399,121.580055,25.050005" projParameter="+proj=utm +zone=51 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <node id="12869818302" x="745.67" y="12.39" type="traffic_light" tl="12869818302"/>
+    <node id="1720054548" x="757.97" y="389.90" type="dead_end"/>
+    <node id="1720054581" x="745.95" y="390.10" type="traffic_light" tl="1720054581"/>
+    <node id="1720054618" x="747.06" y="456.35" type="traffic_light" tl="1720054618"/>
+    <node id="3408721293" x="15.00" y="55.35" type="traffic_light" tl="3408721293"/>
+    <node id="3666244143" x="746.80" y="137.99" type="traffic_light" tl="3666244143"/>
+    <node id="5041601393" x="757.54" y="141.43" type="traffic_light" tl="5041601393"/>
+    <node id="5041601394" x="747.05" y="141.14" type="traffic_light" tl="5041601394"/>
+    <node id="6223079733" x="410.46" y="313.51" type="traffic_light" tl="6223079733"/>
+    <node id="6223079742" x="417.36" y="303.28" type="traffic_light" tl="6223079742"/>
+    <node id="656401514" x="20.65" y="41.40" type="dead_end"/>
+    <node id="656401515" x="0.00" y="41.71" type="dead_end"/>
+    <node id="656401576" x="181.57" y="160.19" type="traffic_light" tl="656401576"/>
+    <node id="656401577" x="182.35" y="178.35" type="traffic_light" tl="656401577"/>
+    <node id="660877857" x="747.94" y="295.57" type="traffic_light" tl="660877857"/>
+    <node id="660877868" x="571.38" y="343.66" type="traffic_light" tl="660877868"/>
+    <node id="660877885" x="573.69" y="328.43" type="traffic_light" tl="660877885"/>
+    <node id="660878217" x="898.80" y="305.52" type="traffic_light" tl="660878217"/>
+    <node id="660878218" x="898.44" y="293.37" type="traffic_light" tl="660878218"/>
+    <node id="660878276" x="978.57" y="335.54" type="dead_end"/>
+    <node id="660878278" x="981.74" y="322.61" type="dead_end"/>
+    <node id="660878309" x="757.40" y="137.88" type="traffic_light" tl="660878309"/>
+    <node id="660878345" x="748.22" y="283.30" type="traffic_light" tl="660878345"/>
+    <node id="660878346" x="745.68" y="11.52" type="traffic_light" tl="660878346"/>
+    <node id="660878347" x="745.67" y="0.00" type="dead_end"/>
+    <node id="660878349" x="756.18" y="11.21" type="dead_end"/>
+    <node id="660878350" x="757.71" y="283.36" type="traffic_light" tl="660878350"/>
+    <node id="660878351" x="758.28" y="295.40" type="traffic_light" tl="660878351"/>
+    <node id="661022200" x="747.50" y="510.09" type="dead_end"/>
+    <node id="7578456070" x="767.30" y="272.46" type="dead_end"/>
+    <node id="7578456074" x="736.35" y="273.66" type="dead_end"/>
+    <node id="7578456075" x="740.05" y="306.29" type="dead_end"/>
+    <node id="7578517352" x="758.08" y="377.98" type="traffic_light" tl="7578517352"/>
+    <node id="7578517353" x="746.28" y="378.12" type="traffic_light" tl="7578517353"/>
+    <node id="7578529207" x="756.09" y="295.43" type="priority"/>
+    <node id="7578529208" x="758.45" y="298.12" type="priority"/>
+    <node id="7578529209" x="745.16" y="283.37" type="priority"/>
+    <node id="7578529210" x="748.12" y="286.91" type="priority"/>
+    <node id="7578529211" x="752.12" y="291.31" type="dead_end"/>
+    <node id="7578529216" x="769.43" y="295.88" type="traffic_light" tl="7578529216"/>
+    <node id="7578529217" x="768.61" y="283.82" type="traffic_light" tl="7578529217"/>
+    <node id="7578663757" x="745.81" y="397.76" type="traffic_light" tl="7578663757"/>
+    <node id="7578663763" x="747.06" y="447.88" type="traffic_light" tl="7578663763"/>
+    <node id="7578663765" x="747.21" y="464.11" type="traffic_light" tl="7578663765"/>
+    <node id="7578663767" x="747.42" y="499.03" type="traffic_light" tl="7578663767"/>
+    <node id="7578670155" x="970.14" y="331.58" type="traffic_light" tl="7578670155"/>
+    <node id="7578670156" x="972.53" y="318.05" type="traffic_light" tl="7578670156"/>
+    <node id="7578670157" x="904.74" y="307.37" type="traffic_light" tl="7578670157"/>
+    <node id="7578670158" x="904.87" y="294.82" type="traffic_light" tl="7578670158"/>
+    <node id="7578670159" x="892.29" y="304.57" type="traffic_light" tl="7578670159"/>
+    <node id="7578670160" x="892.73" y="292.39" type="traffic_light" tl="7578670160"/>
+    <node id="7578670161" x="748.76" y="295.48" type="priority"/>
+    <node id="7578670162" x="747.75" y="296.72" type="priority"/>
+    <node id="7578670163" x="757.71" y="284.47" type="priority"/>
+    <node id="7578670164" x="758.56" y="283.39" type="priority"/>
+    <node id="7578670165" x="765.90" y="305.46" type="dead_end"/>
+    <node id="7578670166" x="736.96" y="296.42" type="traffic_light" tl="7578670166"/>
+    <node id="7578670167" x="736.58" y="284.06" type="traffic_light" tl="7578670167"/>
+    <node id="7578670168" x="758.75" y="307.38" type="traffic_light" tl="7578670168"/>
+    <node id="7578670169" x="747.68" y="307.64" type="traffic_light" tl="7578670169"/>
+    <node id="7578670171" x="748.58" y="270.91" type="traffic_light" tl="7578670171"/>
+    <node id="7578670172" x="757.44" y="270.56" type="traffic_light" tl="7578670172"/>
+    <node id="7578670174" x="593.45" y="336.41" type="traffic_light" tl="7578670174"/>
+    <node id="7578670175" x="591.16" y="322.80" type="traffic_light" tl="7578670175"/>
+    <node id="7578670177" x="557.84" y="348.11" type="traffic_light" tl="7578670177"/>
+    <node id="7578670178" x="557.07" y="333.59" type="traffic_light" tl="7578670178"/>
+    <node id="7782558084" x="745.58" y="22.41" type="traffic_light" tl="7782558084"/>
+    <node id="7782558087" x="756.14" y="21.69" type="traffic_light" tl="7782558087"/>
+    <node id="7782558101" x="31.25" y="51.19" type="traffic_light" tl="7782558101"/>
+    <node id="7782558239" x="172.99" y="173.09" type="traffic_light" tl="7782558239"/>
+    <node id="7782558243" x="170.97" y="153.90" type="traffic_light" tl="7782558243"/>
+</nodes>

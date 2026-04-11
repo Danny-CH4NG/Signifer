@@ -15,14 +15,25 @@ import xml.etree.ElementTree as ET
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
-from typing import DefaultDict
+from typing import Any, DefaultDict
 
 # scripts/ -> import common.*
 _SCRIPTS_DIR = Path(__file__).resolve().parent.parent
+_REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
-from common.sumo_projection import SumoNetLocation, local_xy_to_lon_lat, parse_net_location
+from common.sumo_projection import (
+    SumoNetLocation,
+    apply_lon_lat_shift_to_path,
+    first_traffic_light_junction_id,
+    junction_wgs84,
+    local_xy_to_lon_lat,
+    lon_lat_shift_for_anchor,
+    parse_junction_xy,
+    parse_net_location,
+)
+from common.tls_links import parse_tls_incoming_lane_links
 
 
 @dataclass(frozen=True)
@@ -65,6 +76,181 @@ def _resolve_commands_paths(commands_json: Path) -> tuple[Path, Path]:
     return scenario, net
 
 
+def _load_intersection_projection_ref(path: Path) -> tuple[str, float, float] | None:
+    """Read ``intersection.id`` + ``projection_check`` center from intersection JSON."""
+    try:
+        with path.open("r", encoding="utf-8") as f:
+            data = json.load(f)
+    except OSError:
+        return None
+    inter = data.get("intersection") or {}
+    jid = inter.get("id")
+    pc = inter.get("projection_check") or {}
+    lat = pc.get("center_lat")
+    lon = pc.get("center_lon")
+    if not jid or lat is None or lon is None:
+        return None
+    return str(jid), float(lon), float(lat)
+
+
+def resolve_geo_alignment(
+    commands_doc: dict[str, Any],
+    net_file: Path,
+    args: argparse.Namespace,
+) -> tuple[dict[str, object], tuple[float, float] | None]:
+    """
+    Compute WGS84 shift so a reference junction matches expected lon/lat (e.g. OSM anchor).
+
+    Returns (report_dict, (delta_lon, delta_lat)) or (report_dict, None).
+    """
+    if getattr(args, "no_geo_alignment", False):
+        return (
+            {
+                "applied": False,
+                "reason": "disabled_by_flag",
+            },
+            None,
+        )
+
+    ref_junction_id: str | None = None
+    ref_lon: float | None = None
+    ref_lat: float | None = None
+
+    if args.geo_ref_lat is not None and args.geo_ref_lon is not None:
+        ref_lat = float(args.geo_ref_lat)
+        ref_lon = float(args.geo_ref_lon)
+        ref_junction_id = args.geo_ref_junction_id
+    elif args.geo_ref_json is not None:
+        loaded = _load_intersection_projection_ref(Path(args.geo_ref_json))
+        if loaded:
+            ref_junction_id, ref_lon, ref_lat = loaded
+    else:
+        meta = commands_doc.get("meta") or {}
+        pr = meta.get("projection_reference")
+        if isinstance(pr, dict):
+            ref_junction_id = pr.get("junctionId") or pr.get("junction_id")
+            if pr.get("lat") is not None:
+                ref_lat = float(pr["lat"])
+            if pr.get("lon") is not None:
+                ref_lon = float(pr["lon"])
+
+        if ref_lon is None or ref_lat is None:
+            candidate = _REPO_ROOT / "input" / "intersection_data.sample.json"
+            if candidate.is_file():
+                loaded = _load_intersection_projection_ref(candidate)
+                if loaded:
+                    jid, rlon, rlat = loaded
+                    if ref_junction_id is None:
+                        ref_junction_id = jid
+                    if ref_lon is None:
+                        ref_lon = rlon
+                    if ref_lat is None:
+                        ref_lat = rlat
+
+    if ref_lon is None or ref_lat is None:
+        return (
+            {
+                "applied": False,
+                "reason": "no_projection_reference",
+                "hint": "Set meta.projection_reference, use --geo-ref-json, or --geo-ref-lat/--geo-ref-lon.",
+            },
+            None,
+        )
+
+    if not ref_junction_id:
+        ref_junction_id = first_traffic_light_junction_id(net_file)
+
+    if not ref_junction_id:
+        return (
+            {
+                "applied": False,
+                "reason": "could_not_resolve_junction_id",
+            },
+            None,
+        )
+
+    if parse_junction_xy(net_file, ref_junction_id) is None:
+        return (
+            {
+                "applied": False,
+                "reason": "junction_not_in_net",
+                "junctionId": ref_junction_id,
+            },
+            None,
+        )
+
+    projected = junction_wgs84(net_file, ref_junction_id)
+    if projected is None:
+        return (
+            {
+                "applied": False,
+                "reason": "junction_projection_failed",
+                "junctionId": ref_junction_id,
+            },
+            None,
+        )
+
+    proj_lon, proj_lat = projected
+    dlon, dlat, err_m = lon_lat_shift_for_anchor(proj_lon, proj_lat, ref_lon, ref_lat)
+    report: dict[str, object] = {
+        "applied": True,
+        "junctionId": ref_junction_id,
+        "projectedCenterLonLat": [proj_lon, proj_lat],
+        "referenceLonLat": [ref_lon, ref_lat],
+        "deltaLon": dlon,
+        "deltaLat": dlat,
+        "errorMetersBefore": round(err_m, 4),
+    }
+    return report, (dlon, dlat)
+
+
+def _merge_strategy_signal_files(
+    scenario_dir: Path,
+    strategy_ids: list[str],
+    delta_lon: float,
+    delta_lat: float,
+    *,
+    net_file: Path,
+    commands_json: Path,
+    geo_alignment_meta: dict[str, object] | None,
+) -> dict[str, object] | None:
+    """Merge per-strategy ``signals-<id>.json`` from run_strategy into one document."""
+    strategies_out: list[dict[str, object]] = []
+    for sid in strategy_ids:
+        p = scenario_dir / f"signals-{sid}.json"
+        if not p.is_file():
+            continue
+        with p.open("r", encoding="utf-8") as f:
+            chunk = json.load(f)
+        locs = chunk.get("signalLocations") or []
+        for row in locs:
+            pos = row.get("position")
+            if isinstance(pos, list) and len(pos) >= 2:
+                pos[0] = float(pos[0]) + delta_lon
+                pos[1] = float(pos[1]) + delta_lat
+        strategies_out.append(
+            {
+                "strategyId": sid,
+                "programs": chunk.get("programs"),
+                "appliedAdjustments": chunk.get("appliedAdjustments"),
+                "signalLocations": locs,
+                "timeline": chunk.get("timeline"),
+            }
+        )
+    if not strategies_out:
+        return None
+    meta: dict[str, object] = {
+        "crs": "EPSG:4326",
+        "timeUnit": "seconds",
+        "netFile": str(net_file),
+        "commandsJson": str(commands_json.resolve()),
+    }
+    if geo_alignment_meta:
+        meta["geoAlignment"] = geo_alignment_meta
+    meta["tlsLinkMap"] = parse_tls_incoming_lane_links(net_file)
+    return {"meta": meta, "strategies": strategies_out}
+
+
 def _load_lane_polylines_xy(net_file: Path) -> dict[str, list[tuple[float, float]]]:
     """Lane id -> polyline vertices in SUMO (x, y) plane."""
     root = ET.parse(net_file).getroot()
@@ -84,6 +270,48 @@ def _load_lane_polylines_xy(net_file: Path) -> dict[str, list[tuple[float, float
             if pts:
                 out[str(lid)] = pts
     return out
+
+
+def _write_lanes_json(
+    lanes_xy: dict[str, list[tuple[float, float]]],
+    net_file: Path,
+    loc: SumoNetLocation,
+    commands_json: Path,
+    output: Path,
+    *,
+    delta_lon: float = 0.0,
+    delta_lat: float = 0.0,
+    geo_alignment_meta: dict[str, object] | None = None,
+) -> None:
+    """Write lane centerlines (lon/lat) for deck.gl; same projection as trips."""
+    lanes_out: list[dict[str, object]] = []
+    for lid in sorted(lanes_xy.keys()):
+        path: list[list[float]] = []
+        for x, y in lanes_xy[lid]:
+            lon, lat = local_xy_to_lon_lat(
+                x,
+                y,
+                loc.net_offset_x,
+                loc.net_offset_y,
+                loc.proj_parameter,
+            )
+            path.append([lon + delta_lon, lat + delta_lat])
+        lanes_out.append({"laneId": lid, "path": path})
+    meta: dict[str, object] = {
+        "crs": "EPSG:4326",
+        "netFile": str(net_file),
+        "commandsJson": str(commands_json.resolve()),
+    }
+    if geo_alignment_meta:
+        meta["geoAlignment"] = geo_alignment_meta
+    out_doc: dict[str, object] = {
+        "meta": meta,
+        "lanes": lanes_out,
+    }
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with output.open("w", encoding="utf-8") as f:
+        json.dump(out_doc, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
 
 def _point_to_polyline_distance_m(
@@ -282,6 +510,47 @@ def main() -> None:
         default=42,
         help="RNG seed for validation subsampling.",
     )
+    parser.add_argument(
+        "--lanes-output",
+        type=Path,
+        default=None,
+        help="Optional path to write lane centerlines JSON (same projection as trips; no extra FCD pass).",
+    )
+    parser.add_argument(
+        "--no-geo-alignment",
+        action="store_true",
+        help="Disable junction-based WGS84 shift (use raw SUMO projection).",
+    )
+    parser.add_argument(
+        "--geo-ref-json",
+        type=Path,
+        default=None,
+        help="Intersection JSON with projection_check (e.g. input/intersection_data.sample.json).",
+    )
+    parser.add_argument(
+        "--geo-ref-junction-id",
+        type=str,
+        default=None,
+        help="Override junction id for geo alignment anchor.",
+    )
+    parser.add_argument(
+        "--geo-ref-lat",
+        type=float,
+        default=None,
+        help="Reference WGS84 latitude for anchor (use with --geo-ref-lon).",
+    )
+    parser.add_argument(
+        "--geo-ref-lon",
+        type=float,
+        default=None,
+        help="Reference WGS84 longitude for anchor (use with --geo-ref-lat).",
+    )
+    parser.add_argument(
+        "--signals-output",
+        type=Path,
+        default=None,
+        help="Merge per-strategy signals-<id>.json into this path (from run_strategy). Default: <output-dir>/signals.json.",
+    )
     args = parser.parse_args()
 
     scenario_dir, net_file = _resolve_commands_paths(args.commands_json.resolve())
@@ -309,9 +578,23 @@ def main() -> None:
 
     trips = _build_trips(accumulator, loc)
 
+    geo_report, geo_delta = resolve_geo_alignment(doc, net_file, args)
+    delta_lon = 0.0
+    delta_lat = 0.0
+    if geo_delta is not None:
+        delta_lon, delta_lat = geo_delta
+        for row in trips:
+            pth = row.get("path")
+            if isinstance(pth, list):
+                apply_lon_lat_shift_to_path(pth, delta_lon, delta_lat)
+
+    lanes_xy: dict[str, list[tuple[float, float]]] | None = None
+    if not args.no_validation or args.lanes_output is not None:
+        lanes_xy = _load_lane_polylines_xy(net_file)
+
     validation_report: dict[str, object] | None = None
     if not args.no_validation:
-        lanes_xy = _load_lane_polylines_xy(net_file)
+        assert lanes_xy is not None
         rng = random.Random(args.seed)
         validation_report = _validate_lane_center(
             accumulator,
@@ -330,16 +613,54 @@ def main() -> None:
             "fcdSources": [{"strategyId": sid, "path": str(p)} for sid, p in fcd_pairs],
             "projParameter": loc.proj_parameter,
             "netOffset": [loc.net_offset_x, loc.net_offset_y],
+            "geoAlignment": geo_report,
         },
         "trips": trips,
     }
-    if validation_report is not None:
+    if validation_report is not None and geo_report is not None:
+        out_doc["validation"] = {"laneCenter": validation_report, "geoAlignment": geo_report}
+    elif validation_report is not None:
         out_doc["validation"] = validation_report
+    elif geo_report is not None:
+        out_doc["validation"] = {"geoAlignment": geo_report}
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w", encoding="utf-8") as f:
         json.dump(out_doc, f, ensure_ascii=False, indent=2)
         f.write("\n")
+
+    if args.lanes_output is not None:
+        assert lanes_xy is not None
+        _write_lanes_json(
+            lanes_xy,
+            net_file,
+            loc,
+            args.commands_json.resolve(),
+            args.lanes_output,
+            delta_lon=delta_lon,
+            delta_lat=delta_lat,
+            geo_alignment_meta=geo_report if geo_report.get("applied") is True else None,
+        )
+        print(f"Wrote lanes to {args.lanes_output}", file=sys.stderr)
+
+    signals_out = args.signals_output
+    if signals_out is None:
+        signals_out = args.output.parent / "signals.json"
+    merged_signals = _merge_strategy_signal_files(
+        scenario_dir,
+        strategy_ids,
+        delta_lon,
+        delta_lat,
+        net_file=net_file,
+        commands_json=args.commands_json.resolve(),
+        geo_alignment_meta=geo_report if geo_report.get("applied") is True else None,
+    )
+    if merged_signals is not None:
+        signals_out.parent.mkdir(parents=True, exist_ok=True)
+        with signals_out.open("w", encoding="utf-8") as f:
+            json.dump(merged_signals, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        print(f"Wrote merged signals to {signals_out}", file=sys.stderr)
 
     if validation_report is not None and not validation_report.get("ok", True):
         print(

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" maxSpeed="13.9" />
+    <route id="route_north_to_west" edges="north_in west_out" />
+    <flow id="north_left_flow" type="car" route="route_north_to_west" vehsPerHour="120.0" begin="0" end="3600" departLane="0" arrivalLane="0" departPos="base" departSpeed="max" />
+    <route id="route_north_to_south" edges="north_in south_out" />
+    <flow id="north_through_flow" type="car" route="route_north_to_south" vehsPerHour="280.0" begin="0" end="3600" departLane="1" arrivalLane="1" departPos="base" departSpeed="max" />
+    <route id="route_north_to_east" edges="north_in east_out" />
+    <flow id="north_right_flow" type="car" route="route_north_to_east" vehsPerHour="90.0" begin="0" end="3600" departLane="2" arrivalLane="2" departPos="base" departSpeed="max" />
+    <route id="route_south_to_east" edges="south_in east_out" />
+    <flow id="south_left_flow" type="car" route="route_south_to_east" vehsPerHour="110.0" begin="0" end="3600" departLane="0" arrivalLane="0" departPos="base" departSpeed="max" />
+    <route id="route_south_to_north" edges="south_in north_out" />
+    <flow id="south_through_flow_lane0" type="car" route="route_south_to_north" vehsPerHour="130.0" begin="0" end="3600" departLane="0" arrivalLane="1" departPos="base" departSpeed="max" />
+    <flow id="south_through_flow_lane1" type="car" route="route_south_to_north" vehsPerHour="130.0" begin="0" end="3600" departLane="1" arrivalLane="2" departPos="base" departSpeed="max" />
+    <route id="route_south_to_west" edges="south_in west_out" />
+    <flow id="south_right_flow" type="car" route="route_south_to_west" vehsPerHour="100.0" begin="0" end="3600" departLane="1" arrivalLane="2" departPos="base" departSpeed="max" />
+    <route id="route_east_to_north" edges="east_in north_out" />
+    <flow id="east_left_flow" type="car" route="route_east_to_north" vehsPerHour="100.0" begin="0" end="3600" departLane="0" arrivalLane="0" departPos="base" departSpeed="max" />
+    <route id="route_east_to_west" edges="east_in west_out" />
+    <flow id="east_through_flow" type="car" route="route_east_to_west" vehsPerHour="240.0" begin="0" end="3600" departLane="1" arrivalLane="1" departPos="base" departSpeed="max" />
+    <route id="route_east_to_south" edges="east_in south_out" />
+    <flow id="east_right_flow" type="car" route="route_east_to_south" vehsPerHour="80.0" begin="0" end="3600" departLane="2" arrivalLane="2" departPos="base" departSpeed="max" />
+    <route id="route_west_to_south" edges="west_in south_out" />
+    <flow id="west_left_flow" type="car" route="route_west_to_south" vehsPerHour="100.0" begin="0" end="3600" departLane="0" arrivalLane="0" departPos="base" departSpeed="max" />
+    <route id="route_west_to_east" edges="west_in east_out" />
+    <flow id="west_through_flow" type="car" route="route_west_to_east" vehsPerHour="250.0" begin="0" end="3600" departLane="1" arrivalLane="1" departPos="base" departSpeed="max" />
+    <route id="route_west_to_north" edges="west_in north_out" />
+    <flow id="west_right_flow" type="car" route="route_west_to_north" vehsPerHour="90.0" begin="0" end="3600" departLane="2" arrivalLane="2" departPos="base" departSpeed="max" />
+</routes>

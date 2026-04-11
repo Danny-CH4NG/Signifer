@@ -8,8 +8,9 @@ import sys
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
+SCRIPTS_DIR = SCRIPT_DIR.parent
 AGENT_COUNCIL_DIR = SCRIPT_DIR.parent / "2_agent_council"
-for candidate in (SCRIPT_DIR, AGENT_COUNCIL_DIR):
+for candidate in (SCRIPT_DIR, SCRIPTS_DIR, AGENT_COUNCIL_DIR):
     if str(candidate) not in sys.path:
         sys.path.insert(0, str(candidate))
 
@@ -17,6 +18,12 @@ from command_loader import build_default_fcd_output_path, load_strategy_context
 from lane_control import apply_lane_closures, build_lane_closure_controller
 from reroute_control import build_reroute_controller
 from signal_control import apply_signal_adjustments
+from signal_export import (
+    SignalTimelineRecorder,
+    capture_all_programs,
+    tls_wgs84_positions,
+    write_signals_json,
+)
 
 
 def parse_args() -> argparse.Namespace:
@@ -111,13 +118,56 @@ def main() -> int:
     applied_signals = []
     lane_closure_controller = None
     reroute_controller = None
+    programs_before: dict = {}
+    programs_after: dict = {}
+    signal_timeline: list = []
+    signal_locations: list = []
+    tls_ids: tuple[str, ...] = ()
     try:
         traci.start(command)
+        tls_ids = tuple(sorted(traci.trafficlight.getIDList()))
+        programs_before = capture_all_programs(traci, tls_ids)
+
         applied_closures = apply_lane_closures(traci, context.strategy.lane_closures)
         lane_closure_controller = build_lane_closure_controller(context.strategy.lane_closures)
         applied_signals = apply_signal_adjustments(traci, context.net_file, context.strategy.signal_adjustments)
+        programs_after = capture_all_programs(traci, tls_ids)
+
+        try:
+            from common.sumo_projection import local_xy_to_lon_lat, parse_net_location
+
+            loc = parse_net_location(context.net_file)
+
+            def _xy_to_ll(x: float, y: float) -> tuple[float, float]:
+                return local_xy_to_lon_lat(
+                    x,
+                    y,
+                    loc.net_offset_x,
+                    loc.net_offset_y,
+                    loc.proj_parameter,
+                )
+
+            signal_locations = tls_wgs84_positions(traci, tls_ids, _xy_to_ll)
+        except ModuleNotFoundError as exc:
+            if "pyproj" in str(exc):
+                print(
+                    "Warning: pyproj is unavailable in this runtime; skip WGS84 signalLocations for this strategy.",
+                    file=sys.stderr,
+                )
+                signal_locations = []
+            else:
+                raise
+
+        signal_recorder = SignalTimelineRecorder(tls_ids) if tls_ids else None
         reroute_controller = build_reroute_controller(context.net_file, context.strategy.reroute_actions)
-        final_time, stats = _run_simulation_loop(traci, end_value, reroute_controller, lane_closure_controller)
+        final_time, stats = _run_simulation_loop(
+            traci,
+            end_value,
+            reroute_controller,
+            lane_closure_controller,
+            signal_recorder,
+        )
+        signal_timeline = signal_recorder.timeline if signal_recorder else []
     finally:
         try:
             traci.close()
@@ -142,18 +192,50 @@ def main() -> int:
             "Reroutes:      "
             + ", ".join(f"{name}={count}" for name, count in sorted(reroute_controller.applied_counts.items()))
         )
+
+    signals_path = fcd_output.parent / f"signals-{context.strategy.id}.json"
+    try:
+        write_signals_json(
+            signals_path,
+            strategy_id=context.strategy.id,
+            net_file=context.net_file,
+            commands_json=context.commands_path,
+            programs_before=programs_before,
+            programs_after=programs_after,
+            timeline=signal_timeline,
+            signal_locations=signal_locations,
+            applied_adjustments=applied_signals,
+        )
+        print(f"Signals JSON:  {signals_path}")
+    except Exception as exc:  # noqa: BLE001
+        print(f"Warning: failed to write signals JSON: {exc}", file=sys.stderr)
+
     return 0
 
 
-def _run_simulation_loop(traci_module, end_value: float | None, reroute_controller, lane_closure_controller) -> tuple[float, dict[str, int]]:
+def _run_simulation_loop(
+    traci_module,
+    end_value: float | None,
+    reroute_controller,
+    lane_closure_controller,
+    signal_recorder,
+) -> tuple[float, dict[str, int]]:
     totals = {
         "loaded": 0,
         "departed": 0,
         "arrived": 0,
     }
+    first_step = True
     if end_value is None:
         while traci_module.simulation.getMinExpectedNumber() > 0:
             traci_module.simulationStep()
+            t = float(traci_module.simulation.getTime())
+            if signal_recorder is not None:
+                if first_step:
+                    signal_recorder.seed_initial(traci_module, t)
+                    first_step = False
+                else:
+                    signal_recorder.step(traci_module, t)
             if reroute_controller is not None:
                 reroute_controller.step(traci_module)
             if lane_closure_controller is not None:
@@ -165,6 +247,13 @@ def _run_simulation_loop(traci_module, end_value: float | None, reroute_controll
 
     while float(traci_module.simulation.getTime()) < end_value:
         traci_module.simulationStep()
+        t = float(traci_module.simulation.getTime())
+        if signal_recorder is not None:
+            if first_step:
+                signal_recorder.seed_initial(traci_module, t)
+                first_step = False
+            else:
+                signal_recorder.step(traci_module, t)
         if reroute_controller is not None:
             reroute_controller.step(traci_module)
         if lane_closure_controller is not None:

@@ -1,3 +1,9 @@
-/SUMO
-/shared_output
-__pycache__
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*.local
+node_modules/
+web/.next/
+web/out/
+design/

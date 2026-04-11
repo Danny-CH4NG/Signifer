@@ -1,0 +1,3649 @@
+{
+  "meta": {
+    "crs": "EPSG:4326",
+    "timeUnit": "seconds",
+    "strategyId": "strategy_3_signal_buffer",
+    "netFile": "/workspace/shared_output/sample_intersection_simple/songshan_songlong_simple.net.xml",
+    "commandsJson": "/workspace/shared_output/sample_intersection_simple/commands.json"
+  },
+  "programs": {
+    "before": {
+      "songshan_songlong_simple": {
+        "programID": "weekday_simple_cross",
+        "type": 0,
+        "currentPhaseIndex": 0,
+        "phases": [
+          {
+            "duration": 10.0,
+            "state": "GrrrGrrrrrrrrrrr",
+            "name": "ns_left",
+            "minDur": 10.0,
+            "maxDur": 10.0
+          },
+          {
+            "duration": 3.0,
+            "state": "yrrryrrrrrrrrrrr",
+            "name": "ns_left_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 22.0,
+            "state": "rGGgrGGgrrrrrrrr",
+            "name": "ns_through",
+            "minDur": 22.0,
+            "maxDur": 22.0
+          },
+          {
+            "duration": 3.0,
+            "state": "ryyyryyyrrrrrrrr",
+            "name": "ns_through_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 10.0,
+            "state": "rrrrrrrrGrrrGrrr",
+            "name": "ew_left",
+            "minDur": 10.0,
+            "maxDur": 10.0
+          },
+          {
+            "duration": 3.0,
+            "state": "rrrrrrrryrrryrrr",
+            "name": "ew_left_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 22.0,
+            "state": "rrrrrrrrrGGgrGGg",
+            "name": "ew_through",
+            "minDur": 22.0,
+            "maxDur": 22.0
+          },
+          {
+            "duration": 3.0,
+            "state": "rrrrrrrrryyyryyy",
+            "name": "ew_through_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 8.0,
+            "state": "rrrrrrrrrrrrrrrr",
+            "name": "all_red",
+            "minDur": 8.0,
+            "maxDur": 8.0
+          }
+        ]
+      }
+    },
+    "after": {
+      "songshan_songlong_simple": {
+        "programID": "weekday_simple_cross",
+        "type": 0,
+        "currentPhaseIndex": 0,
+        "phases": [
+          {
+            "duration": 10.0,
+            "state": "GrrrGrrrrrrrrrrr",
+            "name": "ns_left",
+            "minDur": 10.0,
+            "maxDur": 10.0
+          },
+          {
+            "duration": 3.0,
+            "state": "yrrryrrrrrrrrrrr",
+            "name": "ns_left_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 12.0,
+            "state": "rGGgrGGgrrrrrrrr",
+            "name": "ns_through",
+            "minDur": 22.0,
+            "maxDur": 22.0
+          },
+          {
+            "duration": 3.0,
+            "state": "ryyyryyyrrrrrrrr",
+            "name": "ns_through_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 10.0,
+            "state": "rrrrrrrrGrrrGrrr",
+            "name": "ew_left",
+            "minDur": 10.0,
+            "maxDur": 10.0
+          },
+          {
+            "duration": 3.0,
+            "state": "rrrrrrrryrrryrrr",
+            "name": "ew_left_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 22.0,
+            "state": "rrrrrrrrrGGgrGGg",
+            "name": "ew_through",
+            "minDur": 22.0,
+            "maxDur": 22.0
+          },
+          {
+            "duration": 3.0,
+            "state": "rrrrrrrrryyyryyy",
+            "name": "ew_through_yellow",
+            "minDur": 3.0,
+            "maxDur": 3.0
+          },
+          {
+            "duration": 18.0,
+            "state": "rrrrrrrrrrrrrrrr",
+            "name": "all_red",
+            "minDur": 8.0,
+            "maxDur": 8.0
+          }
+        ]
+      }
+    }
+  },
+  "appliedAdjustments": [
+    {
+      "signal_id": "songshan_songlong_simple",
+      "action": "hold_red",
+      "actual_phase_name": "ns_through",
+      "delta_seconds": 10
+    }
+  ],
+  "signalLocations": [],
+  "timeline": [
+    {
+      "time": 1.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 11.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 14.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 26.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 29.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 39.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 42.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 64.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 67.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 85.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 95.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 98.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 110.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 113.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 123.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 126.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 148.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 151.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 169.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 179.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 182.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 194.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 197.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 207.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 210.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 232.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 235.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 253.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 263.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 266.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 278.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 281.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 291.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 294.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 316.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 319.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 337.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 347.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 350.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 362.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 365.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 375.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 378.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 400.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 403.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 421.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 431.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 434.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 446.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 449.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 459.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 462.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 484.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 487.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 505.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 515.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 518.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 530.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 533.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 543.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 546.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 568.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 571.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 589.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 599.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 602.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 614.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 617.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 627.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 630.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 652.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 655.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 673.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 683.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 686.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 698.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 701.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 711.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 714.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 736.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 739.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 757.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 767.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 770.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 782.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 785.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 795.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 798.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 820.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 823.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 841.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 851.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 854.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 866.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 869.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 879.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 882.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 904.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 907.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 925.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 935.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 938.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 950.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 953.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 963.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 966.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 988.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 991.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1009.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1019.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1022.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1034.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1037.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1047.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1050.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1072.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1075.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1093.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1103.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1106.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1118.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1121.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1131.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1134.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1156.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1159.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1177.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1187.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1190.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1202.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1205.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1215.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1218.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1240.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1243.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1261.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1271.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1274.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1286.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1289.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1299.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1302.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1324.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1327.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1345.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1355.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1358.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1370.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1373.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1383.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1386.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1408.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1411.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1429.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1439.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1442.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1454.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1457.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1467.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1470.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1492.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1495.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1513.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1523.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1526.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1538.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1541.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1551.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1554.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1576.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1579.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1597.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1607.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1610.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1622.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1625.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1635.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1638.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1660.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1663.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1681.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1691.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1694.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1706.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1709.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1719.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1722.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1744.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1747.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1765.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1775.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1778.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1790.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1793.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1803.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1806.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1828.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1831.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1849.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1859.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1862.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1874.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1877.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1887.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1890.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1912.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1915.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1933.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1943.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1946.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1958.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 1961.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 1971.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 1974.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 1996.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 1999.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2017.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2027.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2030.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2042.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2045.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2055.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2058.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2080.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2083.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2101.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2111.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2114.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2126.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2129.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2139.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2142.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2164.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2167.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2185.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2195.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2198.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2210.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2213.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2223.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2226.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2248.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2251.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2269.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2279.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2282.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2294.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2297.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2307.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2310.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2332.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2335.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2353.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2363.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2366.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2378.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2381.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2391.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2394.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2416.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2419.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2437.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2447.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2450.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2462.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2465.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2475.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2478.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2500.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2503.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2521.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2531.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2534.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2546.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2549.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2559.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2562.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2584.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2587.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2605.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2615.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2618.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2630.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2633.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2643.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2646.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2668.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2671.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2689.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2699.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2702.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2714.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2717.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2727.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2730.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2752.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2755.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2773.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2783.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2786.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2798.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2801.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2811.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2814.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2836.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2839.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2857.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2867.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2870.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2882.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2885.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2895.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2898.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 2920.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 2923.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2941.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2951.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2954.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2966.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 2969.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 2979.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 2982.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3004.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3007.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3025.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3035.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3038.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3050.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3053.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3063.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3066.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3088.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3091.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3109.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3119.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3122.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3134.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3137.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3147.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3150.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3172.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3175.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3193.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3203.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3206.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3218.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3221.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3231.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3234.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3256.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3259.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3277.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3287.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3290.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3302.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3305.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3315.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3318.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3340.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3343.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3361.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3371.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3374.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3386.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3389.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3399.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3402.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3424.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3427.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3445.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3455.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3458.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3470.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3473.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3483.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3486.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3508.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3511.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3529.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 0,
+          "state": "GrrrGrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3539.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 1,
+          "state": "yrrryrrrrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3542.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 2,
+          "state": "rGGgrGGgrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3554.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 3,
+          "state": "ryyyryyyrrrrrrrr"
+        }
+      }
+    },
+    {
+      "time": 3557.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 4,
+          "state": "rrrrrrrrGrrrGrrr"
+        }
+      }
+    },
+    {
+      "time": 3567.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 5,
+          "state": "rrrrrrrryrrryrrr"
+        }
+      }
+    },
+    {
+      "time": 3570.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 6,
+          "state": "rrrrrrrrrGGgrGGg"
+        }
+      }
+    },
+    {
+      "time": 3592.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 7,
+          "state": "rrrrrrrrryyyryyy"
+        }
+      }
+    },
+    {
+      "time": 3595.0,
+      "signals": {
+        "songshan_songlong_simple": {
+          "phaseIndex": 8,
+          "state": "rrrrrrrrrrrrrrrr"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+    <edge id="north_in" from="north_node" to="songshan_songlong_simple" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松山路 inbound" />
+    <edge id="north_out" from="songshan_songlong_simple" to="north_node" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松山路 outbound" />
+    <edge id="south_in" from="south_node" to="songshan_songlong_simple" numLanes="2" speed="11.111" priority="1" spreadType="roadCenter" name="松山路 inbound" />
+    <edge id="south_out" from="songshan_songlong_simple" to="south_node" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松山路 outbound" />
+    <edge id="east_in" from="east_node" to="songshan_songlong_simple" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松隆路 inbound" />
+    <edge id="east_out" from="songshan_songlong_simple" to="east_node" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松隆路 outbound" />
+    <edge id="west_in" from="west_node" to="songshan_songlong_simple" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松隆路 inbound" />
+    <edge id="west_out" from="songshan_songlong_simple" to="west_node" numLanes="3" speed="11.111" priority="1" spreadType="roadCenter" name="松隆路 outbound" />
+</edges>

@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-04-10 13:20:41 by Eclipse SUMO netconvert Version 1.12.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="/workspace/input/map.osm"/>
+    </input>
+
+    <output>
+        <output-file value="/workspace/shared_output/sample_intersection_simple/songshan_songlong_simple.base_from_osm.net.xml"/>
+        <plain-output-prefix value="/workspace/shared_output/sample_intersection_simple/plain_osm_patch/source"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<tlLogics version="1.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tllogic_file.xsd">
+    <tlLogic id="12869818302" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="1720054581" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="1720054618" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="3408721293" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="3666244143" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="5041601393" type="static" programID="0" offset="0">
+        <phase duration="79" state="GG"/>
+        <phase duration="6"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+    <tlLogic id="5041601394" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="6223079733" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="6223079742" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="656401576" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="656401577" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="660877857" type="static" programID="0" offset="0">
+        <phase duration="39" state="GGGGGrrr"/>
+        <phase duration="6"  state="yyyyyrrr"/>
+        <phase duration="39" state="rrrrGGGG"/>
+        <phase duration="6"  state="rrrryyyy"/>
+    </tlLogic>
+    <tlLogic id="660877868" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="660877885" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="660878217" type="static" programID="0" offset="0">
+        <phase duration="80" state="G"/>
+        <phase duration="5"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="660878218" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="660878309" type="static" programID="0" offset="0">
+        <phase duration="79" state="GG"/>
+        <phase duration="6"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+    <tlLogic id="660878345" type="static" programID="0" offset="0">
+        <phase duration="39" state="GGGGrrrrr"/>
+        <phase duration="6"  state="yyyyrrrrr"/>
+        <phase duration="39" state="rrrrGGGGG"/>
+        <phase duration="6"  state="rrrryyyyy"/>
+    </tlLogic>
+    <tlLogic id="660878346" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="660878350" type="static" programID="0" offset="0">
+        <phase duration="39" state="GGrrrr"/>
+        <phase duration="6"  state="yyrrrr"/>
+        <phase duration="39" state="rrGGGG"/>
+        <phase duration="6"  state="rryyyy"/>
+    </tlLogic>
+    <tlLogic id="660878351" type="static" programID="0" offset="0">
+        <phase duration="39" state="GGrrr"/>
+        <phase duration="6"  state="yyrrr"/>
+        <phase duration="39" state="GrGGG"/>
+        <phase duration="6"  state="yryyy"/>
+    </tlLogic>
+    <tlLogic id="7578517352" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578517353" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578529216" type="static" programID="0" offset="0">
+        <phase duration="80" state="G"/>
+        <phase duration="5"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="7578529217" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578663757" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578663763" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578663765" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578663767" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670155" type="static" programID="0" offset="0">
+        <phase duration="80" state="G"/>
+        <phase duration="5"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="7578670156" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670157" type="static" programID="0" offset="0">
+        <phase duration="80" state="G"/>
+        <phase duration="5"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="7578670158" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670159" type="static" programID="0" offset="0">
+        <phase duration="80" state="G"/>
+        <phase duration="5"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="7578670160" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670166" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670167" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670168" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670169" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670171" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670172" type="static" programID="0" offset="0">
+        <phase duration="79" state="GG"/>
+        <phase duration="6"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+    <tlLogic id="7578670174" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670175" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670177" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7578670178" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7782558084" type="static" programID="0" offset="0">
+        <phase duration="79" state="GGG"/>
+        <phase duration="6"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7782558087" type="static" programID="0" offset="0">
+        <phase duration="79" state="GG"/>
+        <phase duration="6"  state="yy"/>
+        <phase duration="5"  state="rr"/>
+    </tlLogic>
+    <tlLogic id="7782558101" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7782558239" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+    <tlLogic id="7782558243" type="static" programID="0" offset="0">
+        <phase duration="80" state="GGG"/>
+        <phase duration="5"  state="yyy"/>
+        <phase duration="5"  state="rrr"/>
+    </tlLogic>
+
+    <connection from="18487151#0" to="18487151#1" fromLane="0" toLane="0" tl="7578670155" linkIndex="0"/>
+    <connection from="18487151#1" to="18487151#2" fromLane="0" toLane="0" tl="7578670157" linkIndex="0"/>
+    <connection from="18487151#2" to="18487151#3" fromLane="0" toLane="0" tl="660878217" linkIndex="0"/>
+    <connection from="18487151#3" to="18487151#4" fromLane="0" toLane="0" tl="7578670159" linkIndex="0"/>
+    <connection from="18487151#4" to="18487151#5" fromLane="0" toLane="0" tl="7578529216" linkIndex="0"/>
+    <connection from="18487151#5" to="364912550#0" fromLane="0" toLane="0" tl="660878351" linkIndex="0"/>
+    <connection from="18487151#5" to="364912551#0" fromLane="0" toLane="0" tl="660878351" linkIndex="1"/>
+    <connection from="235514250#1" to="235514250#2" fromLane="0" toLane="0" tl="660878345" linkIndex="4"/>
+    <connection from="235514250#1" to="235514250#2" fromLane="1" toLane="1" tl="660878345" linkIndex="5"/>
+    <connection from="235514250#1" to="235514250#2" fromLane="2" toLane="2" tl="660878345" linkIndex="6"/>
+    <connection from="235514250#1" to="268564484#10" fromLane="2" toLane="1" tl="660878345" linkIndex="7"/>
+    <connection from="235514250#1" to="268564484#10" fromLane="2" toLane="2" tl="660878345" linkIndex="8"/>
+    <connection from="235514250#2" to="235514250#3" fromLane="0" toLane="0" tl="7578670171" linkIndex="0"/>
+    <connection from="235514250#2" to="235514250#3" fromLane="1" toLane="1" tl="7578670171" linkIndex="1"/>
+    <connection from="235514250#2" to="235514250#3" fromLane="2" toLane="2" tl="7578670171" linkIndex="2"/>
+    <connection from="235514250#3" to="235514250#4" fromLane="0" toLane="0" tl="5041601394" linkIndex="0"/>
+    <connection from="235514250#3" to="235514250#4" fromLane="1" toLane="1" tl="5041601394" linkIndex="1"/>
+    <connection from="235514250#3" to="235514250#4" fromLane="2" toLane="2" tl="5041601394" linkIndex="2"/>
+    <connection from="235514250#4" to="235514250#5" fromLane="0" toLane="0" tl="3666244143" linkIndex="0"/>
+    <connection from="235514250#4" to="235514250#5" fromLane="1" toLane="1" tl="3666244143" linkIndex="1"/>
+    <connection from="235514250#4" to="235514250#5" fromLane="2" toLane="2" tl="3666244143" linkIndex="2"/>
+    <connection from="235514250#5" to="235514250#6" fromLane="0" toLane="0" tl="7782558084" linkIndex="0"/>
+    <connection from="235514250#5" to="235514250#6" fromLane="1" toLane="1" tl="7782558084" linkIndex="1"/>
+    <connection from="235514250#5" to="235514250#6" fromLane="2" toLane="2" tl="7782558084" linkIndex="2"/>
+    <connection from="235514250#6" to="235514250#7" fromLane="0" toLane="0" tl="12869818302" linkIndex="0"/>
+    <connection from="235514250#6" to="235514250#7" fromLane="1" toLane="1" tl="12869818302" linkIndex="1"/>
+    <connection from="235514250#6" to="235514250#7" fromLane="2" toLane="2" tl="12869818302" linkIndex="2"/>
+    <connection from="235514250#7" to="235514250#8" fromLane="0" toLane="0" tl="660878346" linkIndex="0"/>
+    <connection from="235514250#7" to="235514250#8" fromLane="1" toLane="1" tl="660878346" linkIndex="1"/>
+    <connection from="235514250#7" to="235514250#8" fromLane="2" toLane="2" tl="660878346" linkIndex="2"/>
+    <connection from="235514255#0" to="235514255#1" fromLane="0" toLane="0" tl="7578670166" linkIndex="0"/>
+    <connection from="235514255#0" to="235514255#1" fromLane="1" toLane="1" tl="7578670166" linkIndex="1"/>
+    <connection from="235514255#0" to="235514255#1" fromLane="2" toLane="2" tl="7578670166" linkIndex="2"/>
+    <connection from="235514255#1" to="235514255#2" fromLane="0" toLane="0" tl="7578670174" linkIndex="0"/>
+    <connection from="235514255#1" to="235514255#2" fromLane="1" toLane="1" tl="7578670174" linkIndex="1"/>
+    <connection from="235514255#1" to="235514255#2" fromLane="2" toLane="2" tl="7578670174" linkIndex="2"/>
+    <connection from="235514255#2" to="235514255#3" fromLane="0" toLane="0" tl="660877868" linkIndex="0"/>
+    <connection from="235514255#2" to="235514255#3" fromLane="1" toLane="1" tl="660877868" linkIndex="1"/>
+    <connection from="235514255#2" to="235514255#3" fromLane="2" toLane="2" tl="660877868" linkIndex="2"/>
+    <connection from="235514255#3" to="235514255#4" fromLane="0" toLane="0" tl="7578670177" linkIndex="0"/>
+    <connection from="235514255#3" to="235514255#4" fromLane="1" toLane="1" tl="7578670177" linkIndex="1"/>
+    <connection from="235514255#3" to="235514255#4" fromLane="2" toLane="2" tl="7578670177" linkIndex="2"/>
+    <connection from="235514255#4" to="235514255#5" fromLane="0" toLane="0" tl="6223079733" linkIndex="0"/>
+    <connection from="235514255#4" to="235514255#5" fromLane="1" toLane="1" tl="6223079733" linkIndex="1"/>
+    <connection from="235514255#4" to="235514255#5" fromLane="2" toLane="2" tl="6223079733" linkIndex="2"/>
+    <connection from="235514255#5" to="235514255#6" fromLane="0" toLane="0" tl="656401577" linkIndex="0"/>
+    <connection from="235514255#5" to="235514255#6" fromLane="1" toLane="1" tl="656401577" linkIndex="1"/>
+    <connection from="235514255#5" to="235514255#6" fromLane="2" toLane="2" tl="656401577" linkIndex="2"/>
+    <connection from="235514255#6" to="235514255#7" fromLane="0" toLane="0" tl="7782558239" linkIndex="0"/>
+    <connection from="235514255#6" to="235514255#7" fromLane="1" toLane="1" tl="7782558239" linkIndex="1"/>
+    <connection from="235514255#6" to="235514255#7" fromLane="2" toLane="2" tl="7782558239" linkIndex="2"/>
+    <connection from="235514255#7" to="235514255#8" fromLane="0" toLane="0" tl="3408721293" linkIndex="0"/>
+    <connection from="235514255#7" to="235514255#8" fromLane="1" toLane="1" tl="3408721293" linkIndex="1"/>
+    <connection from="235514255#7" to="235514255#8" fromLane="2" toLane="2" tl="3408721293" linkIndex="2"/>
+    <connection from="241518678#0" to="241518678#1" fromLane="0" toLane="0" tl="7782558087" linkIndex="0"/>
+    <connection from="241518678#0" to="241518678#1" fromLane="1" toLane="1" tl="7782558087" linkIndex="1"/>
+    <connection from="241518678#1" to="241518678#2" fromLane="0" toLane="0" tl="660878309" linkIndex="0"/>
+    <connection from="241518678#1" to="241518678#2" fromLane="1" toLane="1" tl="660878309" linkIndex="1"/>
+    <connection from="241518678#2" to="241518678#3" fromLane="0" toLane="0" tl="5041601393" linkIndex="0"/>
+    <connection from="241518678#2" to="241518678#3" fromLane="1" toLane="1" tl="5041601393" linkIndex="1"/>
+    <connection from="241518678#3" to="241518678#4" fromLane="0" toLane="0" tl="7578670172" linkIndex="0"/>
+    <connection from="241518678#3" to="241518678#4" fromLane="1" toLane="1" tl="7578670172" linkIndex="1"/>
+    <connection from="241518678#4" to="288354571#0" fromLane="0" toLane="0" tl="660878350" linkIndex="0"/>
+    <connection from="241518678#4" to="288354569#0" fromLane="1" toLane="0" tl="660878350" linkIndex="1"/>
+    <connection from="268564484#0" to="268564484#1" fromLane="0" toLane="0" tl="7782558101" linkIndex="0"/>
+    <connection from="268564484#0" to="268564484#1" fromLane="1" toLane="1" tl="7782558101" linkIndex="1"/>
+    <connection from="268564484#0" to="268564484#1" fromLane="2" toLane="2" tl="7782558101" linkIndex="2"/>
+    <connection from="268564484#1" to="268564484#2" fromLane="0" toLane="0" tl="7782558243" linkIndex="0"/>
+    <connection from="268564484#1" to="268564484#2" fromLane="1" toLane="1" tl="7782558243" linkIndex="1"/>
+    <connection from="268564484#1" to="268564484#2" fromLane="2" toLane="2" tl="7782558243" linkIndex="2"/>
+    <connection from="268564484#10" to="288354571#0" fromLane="0" toLane="0" tl="660878350" linkIndex="2"/>
+    <connection from="268564484#10" to="288354571#0" fromLane="1" toLane="1" tl="660878350" linkIndex="3"/>
+    <connection from="268564484#10" to="288354571#0" fromLane="2" toLane="2" tl="660878350" linkIndex="4"/>
+    <connection from="268564484#10" to="288354569#0" fromLane="2" toLane="0" tl="660878350" linkIndex="5"/>
+    <connection from="268564484#2" to="268564484#3" fromLane="0" toLane="0" tl="656401576" linkIndex="0"/>
+    <connection from="268564484#2" to="268564484#3" fromLane="1" toLane="1" tl="656401576" linkIndex="1"/>
+    <connection from="268564484#2" to="268564484#3" fromLane="2" toLane="2" tl="656401576" linkIndex="2"/>
+    <connection from="268564484#3" to="268564484#4" fromLane="0" toLane="0" tl="6223079742" linkIndex="0"/>
+    <connection from="268564484#3" to="268564484#4" fromLane="1" toLane="1" tl="6223079742" linkIndex="1"/>
+    <connection from="268564484#3" to="268564484#4" fromLane="2" toLane="2" tl="6223079742" linkIndex="2"/>
+    <connection from="268564484#4" to="268564484#5" fromLane="0" toLane="0" tl="7578670178" linkIndex="0"/>
+    <connection from="268564484#4" to="268564484#5" fromLane="1" toLane="1" tl="7578670178" linkIndex="1"/>
+    <connection from="268564484#4" to="268564484#5" fromLane="2" toLane="2" tl="7578670178" linkIndex="2"/>
+    <connection from="268564484#5" to="268564484#6" fromLane="0" toLane="0" tl="660877885" linkIndex="0"/>
+    <connection from="268564484#5" to="268564484#6" fromLane="1" toLane="1" tl="660877885" linkIndex="1"/>
+    <connection from="268564484#5" to="268564484#6" fromLane="2" toLane="2" tl="660877885" linkIndex="2"/>
+    <connection from="268564484#6" to="268564484#7" fromLane="0" toLane="0" tl="7578670175" linkIndex="0"/>
+    <connection from="268564484#6" to="268564484#7" fromLane="1" toLane="1" tl="7578670175" linkIndex="1"/>
+    <connection from="268564484#6" to="268564484#7" fromLane="2" toLane="2" tl="7578670175" linkIndex="2"/>
+    <connection from="268564484#7" to="268564484#8" fromLane="0" toLane="0" tl="7578670167" linkIndex="0"/>
+    <connection from="268564484#7" to="268564484#8" fromLane="1" toLane="1" tl="7578670167" linkIndex="1"/>
+    <connection from="268564484#7" to="268564484#8" fromLane="2" toLane="2" tl="7578670167" linkIndex="2"/>
+    <connection from="268564484#9" to="235514250#2" fromLane="0" toLane="0" tl="660878345" linkIndex="0"/>
+    <connection from="268564484#9" to="268564484#10" fromLane="0" toLane="0" tl="660878345" linkIndex="1"/>
+    <connection from="268564484#9" to="268564484#10" fromLane="1" toLane="1" tl="660878345" linkIndex="2"/>
+    <connection from="268564484#9" to="268564484#10" fromLane="2" toLane="2" tl="660878345" linkIndex="3"/>
+    <connection from="288354569#1" to="364912550#0" fromLane="0" toLane="1" tl="660878351" linkIndex="2"/>
+    <connection from="288354569#1" to="364912550#0" fromLane="0" toLane="2" tl="660878351" linkIndex="3"/>
+    <connection from="288354569#1" to="364912551#0" fromLane="0" toLane="0" tl="660878351" linkIndex="4"/>
+    <connection from="288354571#1" to="288354571#2" fromLane="0" toLane="0" tl="7578529217" linkIndex="0"/>
+    <connection from="288354571#1" to="288354571#2" fromLane="1" toLane="1" tl="7578529217" linkIndex="1"/>
+    <connection from="288354571#1" to="288354571#2" fromLane="2" toLane="2" tl="7578529217" linkIndex="2"/>
+    <connection from="288354571#2" to="288354571#3" fromLane="0" toLane="0" tl="7578670160" linkIndex="0"/>
+    <connection from="288354571#2" to="288354571#3" fromLane="1" toLane="1" tl="7578670160" linkIndex="1"/>
+    <connection from="288354571#2" to="288354571#3" fromLane="2" toLane="2" tl="7578670160" linkIndex="2"/>
+    <connection from="288354571#3" to="288354571#4" fromLane="0" toLane="0" tl="660878218" linkIndex="0"/>
+    <connection from="288354571#3" to="288354571#4" fromLane="1" toLane="1" tl="660878218" linkIndex="1"/>
+    <connection from="288354571#3" to="288354571#4" fromLane="2" toLane="2" tl="660878218" linkIndex="2"/>
+    <connection from="288354571#4" to="288354571#5" fromLane="0" toLane="0" tl="7578670158" linkIndex="0"/>
+    <connection from="288354571#4" to="288354571#5" fromLane="1" toLane="1" tl="7578670158" linkIndex="1"/>
+    <connection from="288354571#4" to="288354571#5" fromLane="2" toLane="2" tl="7578670158" linkIndex="2"/>
+    <connection from="288354571#5" to="288354571#6" fromLane="0" toLane="0" tl="7578670156" linkIndex="0"/>
+    <connection from="288354571#5" to="288354571#6" fromLane="1" toLane="1" tl="7578670156" linkIndex="1"/>
+    <connection from="288354571#5" to="288354571#6" fromLane="2" toLane="2" tl="7578670156" linkIndex="2"/>
+    <connection from="364912550#1" to="364912550#2" fromLane="0" toLane="0" tl="7578670168" linkIndex="0"/>
+    <connection from="364912550#1" to="364912550#2" fromLane="1" toLane="1" tl="7578670168" linkIndex="1"/>
+    <connection from="364912550#1" to="364912550#2" fromLane="2" toLane="2" tl="7578670168" linkIndex="2"/>
+    <connection from="364912550#2" to="364912550#3" fromLane="0" toLane="0" tl="7578517352" linkIndex="0"/>
+    <connection from="364912550#2" to="364912550#3" fromLane="1" toLane="1" tl="7578517352" linkIndex="1"/>
+    <connection from="364912550#2" to="364912550#3" fromLane="2" toLane="2" tl="7578517352" linkIndex="2"/>
+    <connection from="364912551#2" to="235514255#0" fromLane="0" toLane="1" tl="660877857" linkIndex="0"/>
+    <connection from="364912551#2" to="235514255#0" fromLane="0" toLane="2" tl="660877857" linkIndex="1"/>
+    <connection from="364912551#2" to="235514250#0" fromLane="0" toLane="1" tl="660877857" linkIndex="2"/>
+    <connection from="364912551#2" to="235514250#0" fromLane="0" toLane="2" tl="660877857" linkIndex="3"/>
+    <connection from="50160225#0" to="50160225#1" fromLane="0" toLane="0" tl="7578663767" linkIndex="0"/>
+    <connection from="50160225#0" to="50160225#1" fromLane="1" toLane="1" tl="7578663767" linkIndex="1"/>
+    <connection from="50160225#0" to="50160225#1" fromLane="2" toLane="2" tl="7578663767" linkIndex="2"/>
+    <connection from="50160225#1" to="50160225#2" fromLane="0" toLane="0" tl="7578663765" linkIndex="0"/>
+    <connection from="50160225#1" to="50160225#2" fromLane="1" toLane="1" tl="7578663765" linkIndex="1"/>
+    <connection from="50160225#1" to="50160225#2" fromLane="2" toLane="2" tl="7578663765" linkIndex="2"/>
+    <connection from="50160225#2" to="50160225#3" fromLane="0" toLane="0" tl="1720054618" linkIndex="0"/>
+    <connection from="50160225#2" to="50160225#3" fromLane="1" toLane="1" tl="1720054618" linkIndex="1"/>
+    <connection from="50160225#2" to="50160225#3" fromLane="2" toLane="2" tl="1720054618" linkIndex="2"/>
+    <connection from="50160225#3" to="50160225#4" fromLane="0" toLane="0" tl="7578663763" linkIndex="0"/>
+    <connection from="50160225#3" to="50160225#4" fromLane="1" toLane="1" tl="7578663763" linkIndex="1"/>
+    <connection from="50160225#3" to="50160225#4" fromLane="2" toLane="2" tl="7578663763" linkIndex="2"/>
+    <connection from="50160225#4" to="50160225#5" fromLane="0" toLane="0" tl="7578663757" linkIndex="0"/>
+    <connection from="50160225#4" to="50160225#5" fromLane="1" toLane="1" tl="7578663757" linkIndex="1"/>
+    <connection from="50160225#4" to="50160225#5" fromLane="2" toLane="2" tl="7578663757" linkIndex="2"/>
+    <connection from="50160225#5" to="50160225#6" fromLane="0" toLane="0" tl="1720054581" linkIndex="0"/>
+    <connection from="50160225#5" to="50160225#6" fromLane="1" toLane="1" tl="1720054581" linkIndex="1"/>
+    <connection from="50160225#5" to="50160225#6" fromLane="2" toLane="2" tl="1720054581" linkIndex="2"/>
+    <connection from="50160225#6" to="50160225#7" fromLane="0" toLane="0" tl="7578517353" linkIndex="0"/>
+    <connection from="50160225#6" to="50160225#7" fromLane="1" toLane="1" tl="7578517353" linkIndex="1"/>
+    <connection from="50160225#6" to="50160225#7" fromLane="2" toLane="2" tl="7578517353" linkIndex="2"/>
+    <connection from="50160225#7" to="50160225#8" fromLane="0" toLane="0" tl="7578670169" linkIndex="0"/>
+    <connection from="50160225#7" to="50160225#8" fromLane="1" toLane="1" tl="7578670169" linkIndex="1"/>
+    <connection from="50160225#7" to="50160225#8" fromLane="2" toLane="2" tl="7578670169" linkIndex="2"/>
+    <connection from="50160225#9" to="235514255#0" fromLane="0" toLane="0" tl="660877857" linkIndex="4"/>
+    <connection from="50160225#9" to="235514250#0" fromLane="0" toLane="0" tl="660877857" linkIndex="5"/>
+    <connection from="50160225#9" to="235514250#0" fromLane="1" toLane="1" tl="660877857" linkIndex="6"/>
+    <connection from="50160225#9" to="235514250#0" fromLane="2" toLane="2" tl="660877857" linkIndex="7"/>
+</tlLogics>

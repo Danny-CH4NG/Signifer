@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<net xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.9" junctionCornerDetail="5" limitTurnSpeed="5.50" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+    <location netOffset="-356406.61,-2770904.30" convBoundary="0.00,0.00,240.00,240.00" origBoundary="121.570355,25.045399,121.580055,25.050005" projParameter="+proj=utm +zone=51 +ellps=WGS84 +datum=WGS84 +units=m +no_defs" />
+    <edge id=":songshan_songlong_simple_0" function="internal">
+        <lane id=":songshan_songlong_simple_0_0" index="0" speed="6.51" length="9.03" shape="112.00,133.60 111.65,131.15 110.60,129.40 108.85,128.35 106.40,128.00" />
+    </edge>
+    <edge id=":songshan_songlong_simple_1" function="internal">
+        <lane id=":songshan_songlong_simple_1_0" index="0" speed="11.11" length="27.25" shape="115.20,133.60 116.80,106.40" />
+        <lane id=":songshan_songlong_simple_1_1" index="1" speed="11.11" length="27.25" shape="118.40,133.60 120.00,106.40" />
+    </edge>
+    <edge id=":songshan_songlong_simple_3" function="internal">
+        <lane id=":songshan_songlong_simple_3_0" index="0" speed="10.36" length="7.18" shape="118.40,133.60 119.35,126.95 119.59,126.55" />
+    </edge>
+    <edge id=":songshan_songlong_simple_16" function="internal">
+        <lane id=":songshan_songlong_simple_16_0" index="0" speed="10.36" length="17.33" shape="119.59,126.55 122.20,122.20 126.95,119.35 133.60,118.40" />
+    </edge>
+    <edge id=":songshan_songlong_simple_4" function="internal">
+        <lane id=":songshan_songlong_simple_4_0" index="0" speed="6.51" length="9.03" shape="133.60,128.00 131.15,128.35 129.40,129.40 128.35,131.15 128.00,133.60" />
+    </edge>
+    <edge id=":songshan_songlong_simple_5" function="internal">
+        <lane id=":songshan_songlong_simple_5_0" index="0" speed="11.11" length="27.20" shape="133.60,124.80 106.40,124.80" />
+        <lane id=":songshan_songlong_simple_5_1" index="1" speed="11.11" length="27.20" shape="133.60,121.60 106.40,121.60" />
+    </edge>
+    <edge id=":songshan_songlong_simple_7" function="internal">
+        <lane id=":songshan_songlong_simple_7_0" index="0" speed="10.10" length="23.24" shape="133.60,121.60 127.65,120.65 123.40,117.80 120.85,113.05 120.00,106.40" />
+    </edge>
+    <edge id=":songshan_songlong_simple_8" function="internal">
+        <lane id=":songshan_songlong_simple_8_0" index="0" speed="6.92" length="10.35" shape="126.40,106.40 126.85,108.85 128.20,110.60 130.45,111.65 133.60,112.00" />
+    </edge>
+    <edge id=":songshan_songlong_simple_9" function="internal">
+        <lane id=":songshan_songlong_simple_9_0" index="0" speed="11.11" length="27.25" shape="126.40,106.40 124.80,133.60" />
+        <lane id=":songshan_songlong_simple_9_1" index="1" speed="11.11" length="27.25" shape="123.20,106.40 121.60,133.60" />
+    </edge>
+    <edge id=":songshan_songlong_simple_11" function="internal">
+        <lane id=":songshan_songlong_simple_11_0" index="0" speed="10.62" length="7.19" shape="123.20,106.40 122.15,113.05 121.90,113.43" />
+    </edge>
+    <edge id=":songshan_songlong_simple_17" function="internal">
+        <lane id=":songshan_songlong_simple_17_0" index="0" speed="10.62" length="18.63" shape="121.90,113.43 119.00,117.80 113.75,120.65 106.40,121.60" />
+    </edge>
+    <edge id=":songshan_songlong_simple_12" function="internal">
+        <lane id=":songshan_songlong_simple_12_0" index="0" speed="6.92" length="10.35" shape="106.40,112.00 109.55,111.65 111.80,110.60 113.15,108.85 113.60,106.40" />
+    </edge>
+    <edge id=":songshan_songlong_simple_13" function="internal">
+        <lane id=":songshan_songlong_simple_13_0" index="0" speed="11.11" length="27.20" shape="106.40,115.20 133.60,115.20" />
+        <lane id=":songshan_songlong_simple_13_1" index="1" speed="11.11" length="27.20" shape="106.40,118.40 133.60,118.40" />
+    </edge>
+    <edge id=":songshan_songlong_simple_15" function="internal">
+        <lane id=":songshan_songlong_simple_15_0" index="0" speed="10.36" length="24.51" shape="106.40,118.40 113.05,119.35 117.80,122.20 120.65,126.95 121.60,133.60" />
+    </edge>
+    <edge id="east_in" from="east_node" to="songshan_songlong_simple" name="松隆路 inbound" priority="1" spreadType="roadCenter">
+        <lane id="east_in_0" index="0" speed="11.11" length="106.40" shape="240.00,128.00 133.60,128.00" />
+        <lane id="east_in_1" index="1" speed="11.11" length="106.40" shape="240.00,124.80 133.60,124.80" />
+        <lane id="east_in_2" index="2" speed="11.11" length="106.40" shape="240.00,121.60 133.60,121.60" />
+    </edge>
+    <edge id="east_out" from="songshan_songlong_simple" to="east_node" name="松隆路 outbound" priority="1" spreadType="roadCenter">
+        <lane id="east_out_0" index="0" speed="11.11" length="106.40" shape="133.60,112.00 240.00,112.00" />
+        <lane id="east_out_1" index="1" speed="11.11" length="106.40" shape="133.60,115.20 240.00,115.20" />
+        <lane id="east_out_2" index="2" speed="11.11" length="106.40" shape="133.60,118.40 240.00,118.40" />
+    </edge>
+    <edge id="north_in" from="north_node" to="songshan_songlong_simple" name="松山路 inbound" priority="1" spreadType="roadCenter">
+        <lane id="north_in_0" index="0" speed="11.11" length="106.40" shape="112.00,240.00 112.00,133.60" />
+        <lane id="north_in_1" index="1" speed="11.11" length="106.40" shape="115.20,240.00 115.20,133.60" />
+        <lane id="north_in_2" index="2" speed="11.11" length="106.40" shape="118.40,240.00 118.40,133.60" />
+    </edge>
+    <edge id="north_out" from="songshan_songlong_simple" to="north_node" name="松山路 outbound" priority="1" spreadType="roadCenter">
+        <lane id="north_out_0" index="0" speed="11.11" length="106.40" shape="128.00,133.60 128.00,240.00" />
+        <lane id="north_out_1" index="1" speed="11.11" length="106.40" shape="124.80,133.60 124.80,240.00" />
+        <lane id="north_out_2" index="2" speed="11.11" length="106.40" shape="121.60,133.60 121.60,240.00" />
+    </edge>
+    <edge id="south_in" from="south_node" to="songshan_songlong_simple" name="松山路 inbound" priority="1" spreadType="roadCenter">
+        <lane id="south_in_0" index="0" speed="11.11" length="106.40" shape="126.40,0.00 126.40,106.40" />
+        <lane id="south_in_1" index="1" speed="11.11" length="106.40" shape="123.20,0.00 123.20,106.40" />
+    </edge>
+    <edge id="south_out" from="songshan_songlong_simple" to="south_node" name="松山路 outbound" priority="1" spreadType="roadCenter">
+        <lane id="south_out_0" index="0" speed="11.11" length="106.40" shape="113.60,106.40 113.60,0.00" />
+        <lane id="south_out_1" index="1" speed="11.11" length="106.40" shape="116.80,106.40 116.80,0.00" />
+        <lane id="south_out_2" index="2" speed="11.11" length="106.40" shape="120.00,106.40 120.00,0.00" />
+    </edge>
+    <edge id="west_in" from="west_node" to="songshan_songlong_simple" name="松隆路 inbound" priority="1" spreadType="roadCenter">
+        <lane id="west_in_0" index="0" speed="11.11" length="106.40" shape="0.00,112.00 106.40,112.00" />
+        <lane id="west_in_1" index="1" speed="11.11" length="106.40" shape="0.00,115.20 106.40,115.20" />
+        <lane id="west_in_2" index="2" speed="11.11" length="106.40" shape="0.00,118.40 106.40,118.40" />
+    </edge>
+    <edge id="west_out" from="songshan_songlong_simple" to="west_node" name="松隆路 outbound" priority="1" spreadType="roadCenter">
+        <lane id="west_out_0" index="0" speed="11.11" length="106.40" shape="106.40,128.00 0.00,128.00" />
+        <lane id="west_out_1" index="1" speed="11.11" length="106.40" shape="106.40,124.80 0.00,124.80" />
+        <lane id="west_out_2" index="2" speed="11.11" length="106.40" shape="106.40,121.60 0.00,121.60" />
+    </edge>
+    <tlLogic id="songshan_songlong_simple" type="static" programID="weekday_simple_cross" offset="0">
+        <phase duration="10" state="GrrrGrrrrrrrrrrr" name="ns_left" />
+        <phase duration="3" state="yrrryrrrrrrrrrrr" name="ns_left_yellow" />
+        <phase duration="22" state="rGGgrGGgrrrrrrrr" name="ns_through" />
+        <phase duration="3" state="ryyyryyyrrrrrrrr" name="ns_through_yellow" />
+        <phase duration="10" state="rrrrrrrrGrrrGrrr" name="ew_left" />
+        <phase duration="3" state="rrrrrrrryrrryrrr" name="ew_left_yellow" />
+        <phase duration="22" state="rrrrrrrrrGGgrGGg" name="ew_through" />
+        <phase duration="3" state="rrrrrrrrryyyryyy" name="ew_through_yellow" />
+        <phase duration="8" state="rrrrrrrrrrrrrrrr" name="all_red" />
+    </tlLogic>
+    <junction id="east_node" type="dead_end" x="240.00" y="120.00" incLanes="east_out_0 east_out_1 east_out_2" intLanes="" shape="240.00,120.00 240.00,110.40 240.00,120.00" />
+    <junction id="north_node" type="dead_end" x="120.00" y="240.00" incLanes="north_out_0 north_out_1 north_out_2" intLanes="" shape="120.00,240.00 129.60,240.00 120.00,240.00" />
+    <junction id="songshan_songlong_simple" type="traffic_light" x="120.00" y="120.00" incLanes="north_in_0 north_in_1 north_in_2 east_in_0 east_in_1 east_in_2 south_in_0 south_in_1 west_in_0 west_in_1 west_in_2" intLanes=":songshan_songlong_simple_0_0 :songshan_songlong_simple_1_0 :songshan_songlong_simple_1_1 :songshan_songlong_simple_16_0 :songshan_songlong_simple_4_0 :songshan_songlong_simple_5_0 :songshan_songlong_simple_5_1 :songshan_songlong_simple_7_0 :songshan_songlong_simple_8_0 :songshan_songlong_simple_9_0 :songshan_songlong_simple_9_1 :songshan_songlong_simple_17_0 :songshan_songlong_simple_12_0 :songshan_songlong_simple_13_0 :songshan_songlong_simple_13_1 :songshan_songlong_simple_15_0" shape="110.40,133.60 129.60,133.60 130.04,131.38 130.60,130.60 131.38,130.04 132.38,129.71 133.60,129.60 133.60,110.40 130.49,109.96 129.40,109.40 128.62,108.62 128.16,107.62 128.00,106.40 112.00,106.40 111.38,108.62 110.60,109.40 109.51,109.96 108.11,110.29 106.40,110.40 106.40,129.60 108.62,130.04 109.40,130.60 109.96,131.38 110.29,132.38">
+        <request index="0" response="0000000000000000" foes="0000000000000000" cont="0" />
+        <request index="1" response="1110100011100000" foes="1110100011100000" cont="0" />
+        <request index="2" response="1110100011100000" foes="1110100011100000" cont="0" />
+        <request index="3" response="1110011011100000" foes="1110011011100000" cont="1" />
+        <request index="4" response="0000000000000000" foes="0000000000000000" cont="0" />
+        <request index="5" response="0000100000000000" foes="1000111000001110" cont="0" />
+        <request index="6" response="0000100000000000" foes="1000111000001110" cont="0" />
+        <request index="7" response="0110100000001000" foes="0110111000001110" cont="0" />
+        <request index="8" response="0000000000000000" foes="0000000000000000" cont="0" />
+        <request index="9" response="1110000011101000" foes="1110000011101000" cont="0" />
+        <request index="10" response="1110000011101000" foes="1110000011101000" cont="0" />
+        <request index="11" response="1110000011100110" foes="1110000011100110" cont="1" />
+        <request index="12" response="0000000000000000" foes="0000000000000000" cont="0" />
+        <request index="13" response="0000000000001000" foes="0000111010001110" cont="0" />
+        <request index="14" response="0000000000001000" foes="0000111010001110" cont="0" />
+        <request index="15" response="0000100001101000" foes="0000111001101110" cont="0" />
+    </junction>
+    <junction id="south_node" type="dead_end" x="120.00" y="0.00" incLanes="south_out_0 south_out_1 south_out_2" intLanes="" shape="121.60,0.00 112.00,0.00 121.60,0.00" />
+    <junction id="west_node" type="dead_end" x="0.00" y="120.00" incLanes="west_out_0 west_out_1 west_out_2" intLanes="" shape="0.00,120.00 0.00,129.60 0.00,120.00" />
+    <junction id=":songshan_songlong_simple_16_0" type="internal" x="119.59" y="126.55" incLanes=":songshan_songlong_simple_3_0 east_in_1 east_in_2" intLanes=":songshan_songlong_simple_5_0 :songshan_songlong_simple_5_1 :songshan_songlong_simple_7_0 :songshan_songlong_simple_8_0 :songshan_songlong_simple_9_0 :songshan_songlong_simple_9_1 :songshan_songlong_simple_13_0 :songshan_songlong_simple_13_1 :songshan_songlong_simple_15_0" />
+    <junction id=":songshan_songlong_simple_17_0" type="internal" x="121.90" y="113.43" incLanes=":songshan_songlong_simple_11_0 west_in_1 west_in_2" intLanes=":songshan_songlong_simple_0_0 :songshan_songlong_simple_1_0 :songshan_songlong_simple_1_1 :songshan_songlong_simple_5_0 :songshan_songlong_simple_5_1 :songshan_songlong_simple_7_0 :songshan_songlong_simple_13_0 :songshan_songlong_simple_13_1 :songshan_songlong_simple_15_0" />
+    <connection from="east_in" to="north_out" fromLane="0" toLane="0" via=":songshan_songlong_simple_4_0" tl="songshan_songlong_simple" linkIndex="4" dir="r" state="O" />
+    <connection from="east_in" to="west_out" fromLane="1" toLane="1" via=":songshan_songlong_simple_5_0" tl="songshan_songlong_simple" linkIndex="5" dir="s" state="O" />
+    <connection from="east_in" to="west_out" fromLane="2" toLane="2" via=":songshan_songlong_simple_5_1" tl="songshan_songlong_simple" linkIndex="6" dir="s" state="O" />
+    <connection from="east_in" to="south_out" fromLane="2" toLane="2" via=":songshan_songlong_simple_7_0" tl="songshan_songlong_simple" linkIndex="7" dir="l" state="o" />
+    <connection from="north_in" to="west_out" fromLane="0" toLane="0" via=":songshan_songlong_simple_0_0" tl="songshan_songlong_simple" linkIndex="0" dir="r" state="O" />
+    <connection from="north_in" to="south_out" fromLane="1" toLane="1" via=":songshan_songlong_simple_1_0" tl="songshan_songlong_simple" linkIndex="1" dir="s" state="o" />
+    <connection from="north_in" to="south_out" fromLane="2" toLane="2" via=":songshan_songlong_simple_1_1" tl="songshan_songlong_simple" linkIndex="2" dir="s" state="o" />
+    <connection from="north_in" to="east_out" fromLane="2" toLane="2" via=":songshan_songlong_simple_3_0" tl="songshan_songlong_simple" linkIndex="3" dir="l" state="o" />
+    <connection from="south_in" to="east_out" fromLane="0" toLane="0" via=":songshan_songlong_simple_8_0" tl="songshan_songlong_simple" linkIndex="8" dir="r" state="O" />
+    <connection from="south_in" to="north_out" fromLane="0" toLane="1" via=":songshan_songlong_simple_9_0" tl="songshan_songlong_simple" linkIndex="9" dir="s" state="o" />
+    <connection from="south_in" to="north_out" fromLane="1" toLane="2" via=":songshan_songlong_simple_9_1" tl="songshan_songlong_simple" linkIndex="10" dir="s" state="o" />
+    <connection from="south_in" to="west_out" fromLane="1" toLane="2" via=":songshan_songlong_simple_11_0" tl="songshan_songlong_simple" linkIndex="11" dir="l" state="o" />
+    <connection from="west_in" to="south_out" fromLane="0" toLane="0" via=":songshan_songlong_simple_12_0" tl="songshan_songlong_simple" linkIndex="12" dir="r" state="O" />
+    <connection from="west_in" to="east_out" fromLane="1" toLane="1" via=":songshan_songlong_simple_13_0" tl="songshan_songlong_simple" linkIndex="13" dir="s" state="O" />
+    <connection from="west_in" to="east_out" fromLane="2" toLane="2" via=":songshan_songlong_simple_13_1" tl="songshan_songlong_simple" linkIndex="14" dir="s" state="O" />
+    <connection from="west_in" to="north_out" fromLane="2" toLane="2" via=":songshan_songlong_simple_15_0" tl="songshan_songlong_simple" linkIndex="15" dir="l" state="o" />
+    <connection from=":songshan_songlong_simple_0" to="west_out" fromLane="0" toLane="0" dir="r" state="M" />
+    <connection from=":songshan_songlong_simple_1" to="south_out" fromLane="0" toLane="1" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_1" to="south_out" fromLane="1" toLane="2" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_3" to="east_out" fromLane="0" toLane="2" via=":songshan_songlong_simple_16_0" dir="l" state="m" />
+    <connection from=":songshan_songlong_simple_16" to="east_out" fromLane="0" toLane="2" dir="l" state="M" />
+    <connection from=":songshan_songlong_simple_4" to="north_out" fromLane="0" toLane="0" dir="r" state="M" />
+    <connection from=":songshan_songlong_simple_5" to="west_out" fromLane="0" toLane="1" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_5" to="west_out" fromLane="1" toLane="2" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_7" to="south_out" fromLane="0" toLane="2" dir="l" state="M" />
+    <connection from=":songshan_songlong_simple_8" to="east_out" fromLane="0" toLane="0" dir="r" state="M" />
+    <connection from=":songshan_songlong_simple_9" to="north_out" fromLane="0" toLane="1" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_9" to="north_out" fromLane="1" toLane="2" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_11" to="west_out" fromLane="0" toLane="2" via=":songshan_songlong_simple_17_0" dir="l" state="m" />
+    <connection from=":songshan_songlong_simple_17" to="west_out" fromLane="0" toLane="2" dir="l" state="M" />
+    <connection from=":songshan_songlong_simple_12" to="south_out" fromLane="0" toLane="0" dir="r" state="M" />
+    <connection from=":songshan_songlong_simple_13" to="east_out" fromLane="0" toLane="1" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_13" to="east_out" fromLane="1" toLane="2" dir="s" state="M" />
+    <connection from=":songshan_songlong_simple_15" to="north_out" fromLane="0" toLane="2" dir="l" state="M" />
+</net>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<connections>
+    <connection from="north_in" to="west_out" fromLane="0" toLane="0" tl="songshan_songlong_simple" linkIndex="0" />
+    <connection from="north_in" to="south_out" fromLane="1" toLane="1" tl="songshan_songlong_simple" linkIndex="1" />
+    <connection from="north_in" to="south_out" fromLane="2" toLane="2" tl="songshan_songlong_simple" linkIndex="2" />
+    <connection from="north_in" to="east_out" fromLane="2" toLane="2" tl="songshan_songlong_simple" linkIndex="3" />
+    <connection from="south_in" to="east_out" fromLane="0" toLane="0" tl="songshan_songlong_simple" linkIndex="4" />
+    <connection from="south_in" to="north_out" fromLane="0" toLane="1" tl="songshan_songlong_simple" linkIndex="5" />
+    <connection from="south_in" to="north_out" fromLane="1" toLane="2" tl="songshan_songlong_simple" linkIndex="6" />
+    <connection from="south_in" to="west_out" fromLane="1" toLane="2" tl="songshan_songlong_simple" linkIndex="7" />
+    <connection from="east_in" to="north_out" fromLane="0" toLane="0" tl="songshan_songlong_simple" linkIndex="8" />
+    <connection from="east_in" to="west_out" fromLane="1" toLane="1" tl="songshan_songlong_simple" linkIndex="9" />
+    <connection from="east_in" to="west_out" fromLane="2" toLane="2" tl="songshan_songlong_simple" linkIndex="10" />
+    <connection from="east_in" to="south_out" fromLane="2" toLane="2" tl="songshan_songlong_simple" linkIndex="11" />
+    <connection from="west_in" to="south_out" fromLane="0" toLane="0" tl="songshan_songlong_simple" linkIndex="12" />
+    <connection from="west_in" to="east_out" fromLane="1" toLane="1" tl="songshan_songlong_simple" linkIndex="13" />
+    <connection from="west_in" to="east_out" fromLane="2" toLane="2" tl="songshan_songlong_simple" linkIndex="14" />
+    <connection from="west_in" to="north_out" fromLane="2" toLane="2" tl="songshan_songlong_simple" linkIndex="15" />
+</connections>
